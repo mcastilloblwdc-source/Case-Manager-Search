@@ -102,6 +102,67 @@
       .foot-inner span:last-child { text-align:left; }
     }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
+  
+    /* Homepage resource and category cards */
+    .quick-resources { margin:3px 0 22px; padding:22px 24px 24px; border:1px solid var(--line); border-radius:20px; background:linear-gradient(135deg,#fff 0%,#fbfdfb 100%); box-shadow:0 10px 28px rgba(18,61,53,.045); }
+    .section-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:15px; }
+    .section-heading h2 { font-size:20px; }
+    .eyebrow { margin:0 0 5px; color:var(--tcb-green); font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .section-note { margin:0 0 2px; color:var(--muted); font-size:12px; }
+    .resource-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+    .resource-card { min-width:0; min-height:78px; display:flex; align-items:center; gap:12px; padding:13px 14px; border:1px solid #dfe9e3; border-radius:14px; background:#fff; color:var(--ink); text-align:left; font:inherit; cursor:pointer; box-shadow:0 3px 10px rgba(18,61,53,.035); transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease; }
+    .resource-card:hover { transform:translateY(-2px); border-color:rgba(14,147,67,.42); background:#fcfefc; box-shadow:0 9px 20px rgba(18,61,53,.09); }
+    .resource-card:focus-visible,.filter:focus-visible { outline:3px solid rgba(247,148,29,.55); outline-offset:3px; }
+    .resource-icon { width:38px; height:38px; flex:none; display:grid; place-items:center; border-radius:11px; background:var(--mint); color:var(--tcb-green); }
+    .resource-icon svg { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+    .resource-copy { min-width:0; display:grid; gap:4px; }
+    .resource-copy strong { color:var(--green); font-size:13px; line-height:1.25; }
+    .resource-copy small { color:var(--muted); font-size:10px; line-height:1.35; }
+    .resource-open { flex:none; margin-left:auto; color:var(--tcb-orange); font-size:19px; line-height:1; transition:transform .16s ease; }
+    .resource-card:hover .resource-open { transform:translate(2px,-2px); }
+    .browse { margin:0 0 17px; padding:21px 24px 23px; border:1px solid var(--line); border-radius:20px; background:#fff; box-shadow:0 6px 20px rgba(18,61,53,.035); }
+    .browse .section-heading { margin-bottom:14px; }
+    .filter-list { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+    .filter { min-width:0; min-height:48px; display:flex; align-items:center; justify-content:flex-start; padding:10px 12px; border:1px solid #e1e9e4; border-radius:12px; background:#fff; color:#3e5b53; font:inherit; font-size:12px; text-align:left; box-shadow:0 2px 7px rgba(18,61,53,.025); transition:background .15s,border-color .15s,color .15s,box-shadow .15s; }
+    .filter:hover { background:var(--mint); border-color:rgba(14,147,67,.42); box-shadow:0 5px 12px rgba(18,61,53,.07); }
+    .filter:not([data-filter="all"])::before { width:8px; height:8px; flex:none; margin-right:9px; }
+    .filter.active { background:var(--green); border-color:var(--green); color:#fff; box-shadow:0 5px 14px rgba(18,61,53,.16); }
+    .filter.active::before { background:var(--tcb-orange); box-shadow:0 0 0 3px rgba(247,148,29,.16); }
+    .filter .count { margin-left:auto; padding-left:8px; color:inherit; font-size:10px; font-variant-numeric:tabular-nums; opacity:.72; }
+    .home-support { display:flex; align-items:center; gap:13px; margin:0 0 8px; padding:14px 17px; border:1px solid #e4ebe6; border-radius:15px; background:#f1f6f2; }
+    .support-mark { width:28px; height:28px; flex:none; display:grid; place-items:center; border-radius:50%; background:#fff; color:var(--tcb-green); font-family:Georgia,serif; font-size:17px; font-weight:700; box-shadow:0 0 0 1px #dce9df; }
+    .support-copy { flex:1; }
+    .support-copy strong { display:block; margin-bottom:3px; color:var(--green); font-size:12px; }
+    .support-copy p { margin:0; color:#60726b; font-size:11px; line-height:1.45; }
+    .home-support .source-note { flex:none; margin:0; padding:0; border:0; background:transparent; font-size:10px; }
+    .source-note summary { color:var(--tcb-green); font-weight:750; cursor:pointer; white-space:nowrap; }
+    .source-note[open] { max-width:340px; }
+    .source-note[open] #sourceSummary { margin-top:7px; color:#65766f; font-size:10px; line-height:1.45; }
+    .content { padding:17px 0 55px; }
+    .content .results-head { margin-bottom:12px; }
+    .content .empty { padding:23px 20px; border-style:solid; border-color:#e7eee9; background:#fff; }
+    .content .empty h3 { font-size:15px; }
+    .content .empty p { font-size:12px; }
+    @media(max-width:900px) { .resource-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .filter-list { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:700px) {
+      .quick-resources,.browse { padding:18px 15px; border-radius:17px; }
+      .section-heading { display:block; }
+      .section-note { margin-top:5px; }
+      .resource-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+      .resource-card { min-height:82px; gap:8px; padding:10px; border-radius:12px; }
+      .resource-icon { width:32px; height:32px; border-radius:9px; }
+      .resource-icon svg { width:18px; height:18px; }
+      .resource-copy strong { font-size:11px; }
+      .resource-copy small { font-size:9px; }
+      .resource-open { font-size:16px; }
+      .filter-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+      .filter { min-height:44px; padding:9px; font-size:11px; white-space:normal; flex:initial; }
+      .home-support { align-items:flex-start; flex-wrap:wrap; padding:13px; }
+      .support-copy { flex-basis:calc(100% - 44px); }
+      .home-support .source-note { margin-left:41px; }
+      .source-note[open] { max-width:none; }
+    }
+    @media(max-width:390px) { .resource-grid { grid-template-columns:1fr; } .resource-card { min-height:72px; } .resource-copy strong { font-size:12px; } .resource-copy small { font-size:10px; } }
   </style>
 </head>
 <body>
@@ -118,18 +179,24 @@
         <button id="askButton" type="submit">Search</button>
       </form>
       <p class="search-hint" id="searchHint">Ask in plain language. AskTec gives a direct answer when the sources support one and links you to the source sections.</p>
-      <p class="tool-label">Try a common question</p>
-      <div class="suggestions" aria-label="Suggested questions">
-        <button class="chip" data-query="SNAP 50/50 eligibility and referral">SNAP eligibility</button>
-        <button class="chip" data-query="What must be complete before scheduling an interview?">Interview checklist</button>
-        <button class="chip" data-query="How do I add a participant to the waitlist?">Waitlist steps</button>
-        <button class="chip" data-query="Website request contact attempts">Website requests</button>
-        <button class="chip" data-query="30 60 90 day follow up">30/60/90 follow-up</button>
-        <button class="chip" data-query="Apricot Connect send a form">Apricot Connect</button>
+    </section>
+    <section class="quick-resources" aria-labelledby="quickResourcesTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow">Quick access</p><h2 id="quickResourcesTitle">Frequently Used Resources</h2></div>
+        <p class="section-note">Go straight to guidance staff use often.</p>
+      </div>
+      <div class="resource-grid">
+        <button class="resource-card" type="button" data-query="SNAP 50/50 eligibility and referral"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h11a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h11"/></svg></span><span class="resource-copy"><strong>SNAP Eligibility</strong><small>Referral and eligibility guidance</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
+        <button class="resource-card" type="button" data-query="What must be complete before scheduling an interview?"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9zM7 5H5v16h14V5h-2M8 11l2 2 5-5M8 17h8"/></svg></span><span class="resource-copy"><strong>Interview Checklist</strong><small>What to complete before an interview</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
+        <button class="resource-card" type="button" data-query="How do I add a participant to the waitlist?"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h8M18 14v7m-3.5-3.5h7"/></svg></span><span class="resource-copy"><strong>Waitlist Procedures</strong><small>Steps for managing the waitlist</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
+        <button class="resource-card" type="button" data-query="Website request contact attempts"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4zM8 9h8M8 13h5"/></svg></span><span class="resource-copy"><strong>Website Requests</strong><small>Follow up on requests for services</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
+        <button class="resource-card" type="button" data-query="30 60 90 day follow up"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2M7 3 5 5M17 3l2 2"/></svg></span><span class="resource-copy"><strong>30/60/90-Day Follow-Up</strong><small>Post-program follow-up guidance</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
+        <button class="resource-card" type="button" data-query="Apricot Connect send a form"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg></span><span class="resource-copy"><strong>Apricot Connect</strong><small>Send forms and direct messages</small></span><span class="resource-open" aria-hidden="true">↗</span></button>
       </div>
     </section>
-    <section class="browse" aria-label="Browse guide areas and sources">
-      <p class="tool-label">Browse by area</p>
+    </section>
+    <section class="browse" aria-labelledby="browseTitle">
+      <div class="section-heading"><div><p class="eyebrow">Browse the guide library</p><h2 id="browseTitle">Explore by Area</h2></div><p class="section-note">Choose a topic to see its source passages.</p></div>
       <div class="filter-list" id="filters">
         <button class="filter active" data-filter="all">All areas <span class="count"></span></button>
         <button class="filter" data-filter="Shared Standards">Shared standards <span class="count"></span></button>
@@ -146,10 +213,14 @@
         <button class="filter" data-filter="Community Services">Community Services <span class="count"></span></button>
       </div>
     </section>
+    <section class="home-support" aria-label="About AskTec">
+      <div class="support-mark" aria-hidden="true">i</div>
+      <div class="support-copy"><strong>Guidance with sources</strong><p>Ask in plain language. AskTec searches internal guides and published program information, then links answers to their source sections.</p></div>
+      <details class="source-note"><summary>Sources included</summary><div id="sourceSummary">Loading source details…</div></details>
+    </section>
     <section class="content" aria-live="polite">
       <div class="results-head"><div><h2 id="resultsTitle">Search the full guide set</h2><p id="resultsSub" class="results-sub">Use the search bar or choose an area to browse its source passages.</p></div><span id="resultCount"></span></div>
       <div id="results"><div class="loading">Loading the guides…</div></div>
-      <div class="source-note"><strong>Sources included</strong><div id="sourceSummary">Loading source details…</div></div>
     </section>
   </main>
   <footer><div class="foot-inner"><span>TEC CENTRO BERKS · ASKTEC</span><span>Answers are based on indexed staff guidance and published program information. Check the linked source for context and current requirements.</span></div></footer>
@@ -604,7 +675,7 @@
         title.textContent="Search the full guide set";
         subtitle.textContent=records.length.toLocaleString()+" source passages are searchable across internal guides and public program information.";
         count.textContent=records.length.toLocaleString()+" passages";
-        results.innerHTML='<div class="empty"><h3>What do you need to do?</h3><p>Ask a question in your own words. The finder puts a concise answer first and shows the source sections behind it.</p></div>';
+        results.innerHTML='<div class="empty"><h3>Ask a question in your own words</h3><p>Get a concise response when the guidance supports one, with links to the source sections.</p></div>';
         return;
       }
       if (direct && direct.noAnswer) {
@@ -640,8 +711,8 @@
       results.innerHTML=showConflict(cleanQuery,shown)+answerBox(genericAnswer)+'<details class="supporting-sources"><summary>See '+shown.length+' supporting source '+(shown.length===1?"passage":"passages")+'</summary>'+related+'</details>';
     }
     document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDefault();render(input.value);document.getElementById("resultsTitle").scrollIntoView({behavior:"smooth",block:"start"});});
-    document.querySelectorAll(".chip").forEach(button=>button.addEventListener("click",()=>{input.value=button.dataset.query;activeFilter="all";document.querySelectorAll(".filter").forEach(f=>f.classList.toggle("active",f.dataset.filter==="all"));render(input.value);document.getElementById("resultsTitle").scrollIntoView({behavior:"smooth",block:"start"});}));
-    document.querySelectorAll(".filter").forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;document.querySelectorAll(".filter").forEach(f=>f.classList.toggle("active",f===button));render(input.value);}));
+    document.querySelectorAll(".resource-card").forEach(button=>button.addEventListener("click",()=>{input.value=button.dataset.query;activeFilter="all";document.querySelectorAll(".filter").forEach(f=>{const active=f.dataset.filter==="all";f.classList.toggle("active",active);f.setAttribute("aria-pressed",String(active));});render(input.value);document.getElementById("resultsTitle").scrollIntoView({behavior:"smooth",block:"start"});}));
+    document.querySelectorAll(".filter").forEach(button=>{button.setAttribute("aria-pressed",String(button.classList.contains("active")));button.addEventListener("click",()=>{activeFilter=button.dataset.filter;document.querySelectorAll(".filter").forEach(f=>{const active=f===button;f.classList.toggle("active",active);f.setAttribute("aria-pressed",String(active));});render(input.value);});});
     fetch("./guidance-data.json").then(r=>{if(!r.ok)throw new Error("The guide index could not be loaded.");return r.json();}).then(data=>{
       const sourceRecords=Array.isArray(data)?data:[];
       const groups={};sourceRecords.forEach(r=>groups[r.sourceKind]=(groups[r.sourceKind]||0)+1);
