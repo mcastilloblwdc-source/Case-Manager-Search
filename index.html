@@ -267,6 +267,7 @@
       if (/\b(refer|referral|referrals)\b/.test(q) && /\b(when|student|participant|snap|employment|community|how)\b/.test(q)) return "referral";
       if (/\b(how do i|how can i|how to|steps to|where do i|where can i|where is|where are)\b/.test(q)) return "howto";
       if (/\b(requirements?|eligible|eligibility|qualify|qualifications?)\b/.test(q)) return "requirements";
+      if (/\b(start date|end date|cohort|semester|calendar|when does|when is|start|starts|ends|class dates)\b/.test(q)) return "calendar";
       return "general";
     }
     function scoreRecord(record, terms, rawQuery) {
@@ -304,6 +305,7 @@
       if (record.sourceKind === "Training video") return "<span class=\"tag gray\">Training video</span>";
       if (record.sourceKind === "Official website") return "<span class=\"tag\">Tec Centro website</span>";
       if (record.sourceKind === "Staff clarification") return "<span class=\"tag\">Staff clarification</span>";
+      if (record.sourceKind === "Program calendar") return "<span class=\"tag gold\">Tentative calendar</span>";
       return "<span class=\"tag\">TCB program guide</span>";
     }
     function isNoiseRecord(record) {
@@ -452,14 +454,14 @@
       if (/\b(struggling|difficulty|behind|failing|academic|academically)\b/.test(q) && /\b(student|participant|class|program)\b/.test(q)) {
         return {title:"Supporting a student who is struggling academically",text:"Meet with the student to review available resources, speak with the program coordinator, and document the meeting and actions in Apricot.",sources:[source("staffclar-academic-20261125")].filter(Boolean)};
       }
-      if (/\b(follow up|followup)\b/.test(q) && /\b(form|survey)\b/.test(q)) {
-        return noAnswer("The follow-up form deadline is not specified","Send the form by email or text. If the student does not complete it, call to obtain the information. The provided guidance does not state when the form must first be sent; verify the timing with the supervisor.",["staffclar-followup-20261125"]);
+      if (/\b(follow up|followup)\b/.test(q) && /\b(form|survey|complete|send)\b/.test(q)) {
+        return {title:"Send and follow up on the post-training form",text:"Send the form by email or text as part of the required 30/60/90-day post-graduation contacts. If the student does not complete it or respond, call to obtain the information and document each contact in Apricot → Student Profile → View Folder → [EMPLOYMENT] Job Placement/Employment Retention Tracking. The guide sets 30/60/90-day contact intervals but no separate form-specific deadline; confirm any different survey deadline with the supervisor.",sources:[source("staffclar-followup-20261125"),source("g164"),source("g165")].filter(Boolean)};
       }
       if (/\bsupervised job search\b/.test(q) && /\b(close|closure|when|end|finish)\b/.test(q)) {
         return noAnswer("Supervised job-search closure steps are not specified","Only staff who handle SNAP 50/50 should manage supervised job search. The indexed guidance does not state when or how to close it; verify the closure process with the designated SNAP 50/50 staff.",["staffclar-support-escalation-20261125"]);
       }
-      if (/\b(receipt|receipts)\b/.test(q) && /\b(lost|missing|lose|misplaced)\b/.test(q) && /\b(spal|snap|student|participant)\b/.test(q)) {
-        return noAnswer("The lost-receipt procedure is not specified","The SNAP 50/50 guide says receipts not submitted within 14 days can result in an invoice for the full funded amount, which the participant must repay. It does not give a separate lost-receipt or replacement procedure. Contact designated SNAP 50/50 staff promptly.",["staffclar-spal-receipts-20261125"]);
+      if (/\b(receipt|receipts)\b/.test(q) && /\b(lost|loses?|misplaced|missing)\b/.test(q) && /\b(spal|snap|student|participant)\b/.test(q)) {
+        return {title:"If a participant loses a SNAP receipt",text:"The CAO will invoice the participant for the funded amount, and the participant must repay it. Receipts are due within 14 days after purchase. Contact designated SNAP 50/50 staff promptly to confirm what documentation to record and how to handle the case.",sources:[source("staffclar-spal-receipts-20261125")].filter(Boolean)};
       }
       if (/\b(spal|special allowance)\b/.test(q) && /\b(lifetime|maximum|max|how much funding|how much money)\b/.test(q)) {
         return {title:"SPAL lifetime maximum",text:"The maximum is $1,000 per participant over their lifetime. Check prior approved or issued SPAL funding and the remaining balance before preparing a request; category limits and approval also apply.",sources:[source("g513"),source("staffclar-spal-balance-20261125")].filter(Boolean)};
@@ -468,7 +470,7 @@
         return {title:"SPAL used in another program",text:"The $1,000 SPAL limit is per participant over their lifetime and does not reset when the participant moves between programs. Count prior approved or issued SPAL funding, then ask designated SNAP 50/50 staff to verify the remaining balance before promising funds.",sources:[source("g513"),source("g532"),source("staffclar-spal-balance-20261125")].filter(Boolean)};
       }
       if (/\b(spal|special allowance)\b/.test(q) && /\b(balance|remaining|left|used|laptop|technology|tech)\b/.test(q)) {
-        return {title:"Estimating a participant’s remaining SPAL balance",text:"The lifetime maximum is $1,000. Estimate the remaining amount by subtracting prior SPAL funding that was approved or issued against the lifetime limit; requests that were not approved do not count. Category limits also apply. Have designated SNAP 50/50 staff verify the participant-specific balance before promising funds.",sources:[source("staffclar-spal-balance-20261125")].filter(Boolean)};
+        return {title:"Estimate the remaining SPAL balance",text:"For a working estimate, subtract SPAL amounts the participant has requested or received from the $1,000 lifetime maximum; apply the $350 technology and $150 clothing limits. Because case managers cannot look up an individual balance in CWDS, ask designated SNAP 50/50 staff to verify the balance and whether pending requests count before promising funds.",sources:[source("staffclar-spal-balance-20261125"),source("g513")].filter(Boolean)};
       }
       if (/\b(immediate|urgent|emergency|can't afford|cannot afford|needs help|assistance|support)\b/.test(q) && /\b(transportation|food|housing|financial|clothing|snap|eligibility|student|participant)\b/.test(q) && !/\b(approv\w*)\b/.test(q)) {
         return {title:"Referring a student who needs immediate support",text:"Refer the student to the Community Navigator for help with their needs. If the issue is a SNAP 50/50 payment problem, contact the designated SNAP 50/50 staff.",sources:[source("staffclar-support-escalation-20261125"),source("g497")].filter(Boolean)};
@@ -476,14 +478,14 @@
       if (/\b(snap|spal|50 50)\b/.test(q) && /\b(payment|paid|funds)\b/.test(q) && /\b(problem|issue|missing|wrong|late)\b/.test(q)) {
         return {title:"SNAP 50/50 payment problem",text:"Contact the designated staff who handle SNAP 50/50. Case managers should not use CWDS to investigate the payment themselves.",sources:[source("staffclar-support-escalation-20261125"),source("staffclar-systems-20261125")].filter(Boolean)};
       }
-      if (/\b(reimburse|reimbursement|finance|payment)\w*\b/.test(q) && /\b(student|participant|case|problem|issue|information|handles)\b/.test(q) && !/\b(snap|spal|50 50)\b/.test(q)) {
-        return noAnswer("Student reimbursement and Finance procedures are not specified","The indexed guidance does not explain who handles student reimbursements or payment problems, or what information to include in a Finance request. Please verify with the supervisor or Finance.");
+      if (/\b(reimburse|reimbursement|finance|payment)\w*\b/.test(q) && /\b(student|participant|case|problem|issue|information|handles|who)\b/.test(q) && !/\b(snap|spal|50 50)\b/.test(q)) {
+        return {title:"Student reimbursements and payment questions",text:"The guide does not name an individual owner or required form or deadline for non-SNAP student payment issues. Contact Finance or your supervisor and include the program, transaction date or reference, amount, what happened, and what help is needed. Ask Finance which supporting documents and approved channel to use before sending sensitive student details. For SNAP 50/50 or SPAL payment issues, contact designated SNAP 50/50 staff.",sources:[source("staffclar-finance-20261211")].filter(Boolean)};
       }
       if (/\bcwds\b/.test(q) && /\b(not showing|isn t showing|doesn t show|does not show|missing|appearing|can t access|cannot access|access)\b/.test(q)) {
         return {title:"If a participant is missing from CWDS",text:"Case managers do not use CWDS. Ask the designated SNAP 50/50 staff to check the participant’s CWDS record or resolve access. If the issue is with Apricot or another system, the specific troubleshooting steps are not in the guide; contact your supervisor or system support.",sources:[source("staffclar-systems-20261125")].filter(Boolean)};
       }
       if (/\b(correct|correction|incorrect|wrong|mistake|duplicate|access|can t access|cannot access|not showing|isn t showing|doesn t show|does not show|appear|appearing)\b/.test(q) && /\b(apricot|record|entry|information|system|cwds|data|profile)\b/.test(q)) {
-        return noAnswer("The correction or access procedure is not specified","The indexed guidance does not give steps for correcting an Apricot entry, resolving duplicate records, or troubleshooting general system access. Contact the supervisor or system support. Case managers should send CWDS lookups to designated SNAP 50/50 staff.",["staffclar-systems-20261125"]);
+        return {title:"Correct an Apricot entry or duplicate",text:"Use Apricot as the participant record system, but the current guide does not define an approved edit, merge, or duplicate-resolution workflow. Do not create another profile or guess at a merge. Contact your supervisor or Apricot/IT support for correction steps. For access or technical problems, submit an IT ticket through Teams; route CWDS lookups to designated SNAP 50/50 staff.",sources:[source("staffclar-data-corrections-20261211"),source("staffclar-it-support-20261211")].filter(Boolean)};
       }
       if (/\b(urgent|escalate|escalation|unsure|not sure)\b/.test(q) && /\b(issue|problem|student|participant|guide|handle)\b/.test(q)) {
         return {title:"When to escalate a student issue",text:"Escalate an issue when the relevant guide says to do so, or when it is urgent or you are unsure how to handle it. Contact the supervisor. For SNAP 50/50 payment problems, contact the designated SNAP 50/50 staff.",sources:[source("staffclar-support-escalation-20261125")].filter(Boolean)};
@@ -612,13 +614,95 @@
       }
       return null;
     }
+    function websiteRequirementAnswer(q,byId) {
+      const src=(...ids)=>ids.map(byId).filter(Boolean);
+      if (!/\b(requirements?|eligible|eligibility|qualify|qualifications?)\b/.test(q)) return null;
+      const routes=[
+        [/\b(cdl|commercial driver|commercial drivers license)\b/,"CDL program requirements",["staffclar-cdl-requirements-20261211","web-workforce-cdl"]],
+        [/\b(cna|nurse aide|certified nurse)\b/,"CNA program requirements",["web-cna-requirements-20261211"]],
+        [/\b(phlebotom|blood draw)\b/,"Phlebotomy program requirements",["web-phlebotomy-requirements-20261211"]],
+        [/\b(medical assistant|ma program)\b/,"Medical Assistant requirements",["web-medical-assistant-requirements-20261211"]],
+        [/\b(medical records?|billing|coding)\b/,"Medical Records and Billing requirements",["web-medical-records-requirements-20261211"]],
+        [/\b(culinary|restaurant ready|servsafe)\b/,"Culinary Arts requirements",["web-culinary-requirements-20261211"]],
+        [/\b(hiset|ged|high school equivalency)\b/,"HiSET and GED enrollment requirements",["web-hiset-requirements-20261211","web-abe-hiset"]],
+        [/\b(digital literacy|computer class)\b/,"Digital Literacy enrollment requirements",["web-digital-literacy-requirements-20261211"]],
+        [/\besl\b/,"ESL program requirements",["web-esl-requirements-20261211"]],
+        [/\b(adult basic education|abe)\b/,"Adult Basic Education enrollment requirements",["web-abe-hiset","web-abe-esl"]],
+        [/\b(workforce training|workforce program|training program)\b/,"General Workforce Training requirements",["web-workforce-requirements-20261211"]]
+      ];
+      const match=routes.find(item=>item[0].test(q));
+      if (!match) return {title:"Which program’s requirements do you need?",text:"Tell AskTec the program name (for example, CDL, CNA, Phlebotomy, HiSET, or Digital Literacy). Requirements vary by course; confirm the current checklist with a case worker.",noAnswer:true,sources:src("web-workforce-requirements-20261211")};
+      const sources=src(...match[2]);
+      if (match[1].startsWith("CDL")) return {title:match[1],text:"For CDL A, staff-provided enrollment guidance lists a CDL A learner’s permit, a DOT physical, and English Level 2; applicants below that level should complete the CDL English course. Tec Centro’s public CDL page says the full license, testing, and eligibility details are reviewed during enrollment. Confirm the current cohort checklist with the case worker or Director of Recruitment and Enrollment.",sources:sources};
+      return {title:match[1],text:sources.map(r=>r.text).join(" "),sources:sources};
+    }
+    function programCalendarAnswer(q,byId,intent) {
+      const calendarWords=/\b(start date|end date|when|start|starts|end|ends|duration|how long|weeks|months|length|cohort|semester|calendar|class dates|schedule|class time)\b/.test(q);
+      if (!calendarWords) return null;
+      const aliases=[
+        ["ESL-CDL",/\besl\s*cdl\b/],["CDL",/\bcdl\b|commercial driver/],
+        ["CNA",/\bcna\b|nurse aide|nursing assistant/],["Medical Assistant",/medical assistant/],
+        ["Medical Records & Billing",/medical records?|billing specialist|billing and coding/],
+        ["Phlebotomy",/phlebotom/],["HVAC",/\bhvac\b/],["Facilities Maintenance",/facilities maintenance/],
+        ["Industrial Control Technician",/industrial control|\bict\b/],["Plumbing",/\bplumbing\b/],
+        ["Culinary Arts",/culinary|pastry|servsafe/],["IT Support",/it support|computer support|\bcomptia\b/],
+        ["Forklift",/forklift/],["ESL",/\besl\b|english class|english language/],["HiSET",/\bhiset\b/],
+        ["GED",/\bged\b|high school equivalency/],["Basic Computer Class",/basic computer|digital literacy/]
+      ];
+      const program=aliases.find(item=>item[1].test(q));
+      const noAnswer=(title,text,sources)=>({title:title,text:text,noAnswer:true,sources:(sources||[]).map(byId).filter(Boolean)});
+      if (!program) return noAnswer("Which program’s dates do you need?","Name the program and, if known, the cohort or semester. Dates in the planning calendar are tentative; verify the current calendar in Teams.");
+      const targetPatterns={
+        "ESL-CDL":/esl -cdl/,"CDL":/commercial driver/,"CNA":/certified nurse aide|\bcna\b|nursing assistant/,
+        "Medical Assistant":/medical assistant/,"Medical Records & Billing":/medical record.*billing/,
+        "Phlebotomy":/phlebotom/,"HVAC":/\bhvac\b/,"Facilities Maintenance":/facilities maintenance/,
+        "Industrial Control Technician":/industrial control technician/,"Plumbing":/\bplumbing\b/,
+        "Culinary Arts":/culinary arts|pastry/,"IT Support":/it support specialist/,"Forklift":/forklift/,
+        "ESL":/\besl\b/,"HiSET":/\bhiset\b/,"GED":/\bged\b|high school equivalency/,
+        "Basic Computer Class":/basic computer class/
+      };
+      let entries=records.filter(r=>r.sourceKind==="Program calendar"&&targetPatterns[program[0]].test(norm(r.title+" "+r.text)));
+      if(program[0]==="ESL")entries=entries.filter(r=>!/esl -cdl/.test(norm(r.title+" "+r.text)));
+      const cohort=q.match(/\b(cohort\s+\d+)\b/i);
+      if(cohort)entries=entries.filter(r=>norm(r.title+" "+r.text).includes(cohort[1].toLowerCase()));
+      const year=q.match(/\b(2026|2027|2028)\b/);
+      if(year)entries=entries.filter(r=>norm(r.title+" "+r.text).includes(year[1]));
+      if(!entries.length)return noAnswer("No tentative calendar entry found for "+program[0],"The supplied planning calendar does not show a matching cohort. Check the current calendar in Teams or ask the program supervisor.");
+      const parseDate=r=>({start:(r.text.match(/Listed start date: ([^.]+)\./)||[])[1]||"",end:(r.text.match(/Listed end date: ([^.]+)\./)||[])[1]||"",record:r});
+      let rows=entries.map(parseDate);
+      const now=Date.UTC(2026,11,11);
+      if(!cohort&&/\b(next|upcoming)\b/.test(q))rows=rows.filter(x=>x.start&&Date.parse(x.start+" UTC")>=now);
+      if(!cohort&&/\b(start|starts|when does|when is)\b/.test(q)){const future=rows.filter(x=>x.start&&Date.parse(x.start+" UTC")>=now);if(future.length)rows=future;}
+      const duration=intent==="duration"||/\b(duration|how long|weeks|months|length)\b/.test(q);
+      const span=x=>{if(!x.start||!x.end)return "";const a=Date.parse(x.start+" UTC"),b=Date.parse(x.end+" UTC");if(!Number.isFinite(a)||!Number.isFinite(b)||b<a)return "";return ((Math.round((b-a)/86400000)+1)/7).toFixed(1).replace(/\.0$/,"")+" calendar weeks date-to-date";};
+      const lines=rows.slice(0,6).map(x=>{
+        const session=(x.record.title.match(/—\s*(Cohort\s+\d+|Semester\s+\d+[^:]*)/i)||[])[1]||"Session";
+        let line=session+": ";if(x.start)line+="starts "+x.start;if(x.end)line+=(x.start?", ends ":", ends ")+x.end;
+        if(duration&&x.start&&x.end)line+="; spans about "+span(x);
+        const weeks=(x.record.title+" "+x.record.text).match(/(\d+) weeks?/i);if(duration&&weeks)line+="; the planning calendar calls it a "+weeks[1]+"-week term";
+        if(!x.start&&!x.end)line+="class dates are not listed yet";
+        if(/end.date cell is inconsistent|end-date cell is inconsistent|must not be shared as a valid date/i.test(x.record.text))line+="; the spreadsheet flags an inconsistent end date, so check Teams";
+        if(duration&&program[0]==="Culinary Arts"&&/cohort 1/i.test(session)){line+="; the planning note says 24 weeks with winter break, but Tec Centro’s public page describes the culinary program as 16 weeks";}
+        if(/time field on this CDL row is inconsistent/i.test(x.record.text)&&/\b(schedule|time|meet|days)\b/.test(q))line+="; the time field is also inconsistent, so verify it in Teams";
+        if(/\b(schedule|time|meet|days)\b/.test(q)){const sc=(x.record.text.match(/Schedule as listed: ([^.]+)\./)||[])[1];if(sc&&!/inconsistent/i.test(x.record.text))line+="; schedule as listed: "+sc;}
+        return line;
+      });
+      const lead=duration?"The staff calendar gives tentative date ranges; a date-to-date span is not necessarily the number of instructional weeks. ":"The staff planning calendar lists these tentative dates: ";
+      const answerSources=rows.slice(0,6).map(x=>x.record);
+      if(duration&&program[0]==="Culinary Arts"){const pub=byId("web-culinary-requirements-20261211");if(pub)answerSources.push(pub);}
+      return {title:program[0]+" tentative dates",text:lead+lines.join(". ")+(rows.length>6?". See the source for additional cohorts.":"")+" Check the current calendar in Teams before sharing or relying on dates or times.",sources:answerSources};
+    }
     function curatedAnswer(query) {
       const q=norm(query), intent=questionIntent(query);
       const byId=id=>records.find(r=>r.id===id);
       const staffAnswer=staffClarificationAnswer(q,byId);
       if (staffAnswer) return staffAnswer;
+      const requirementAnswer=websiteRequirementAnswer(q,byId);
+      if (requirementAnswer) return requirementAnswer;
       const guideAnswer=guideQuestionAnswer(q,byId);
       if (guideAnswer) return guideAnswer;
+      const calendarAnswer=programCalendarAnswer(q,byId,intent);
+      if (calendarAnswer) return calendarAnswer;
       if (intent==="howto" && /\b(case notes?|service notes?)\b/.test(q)) {
         return {title:"Add a case note in Apricot",text:"Open the participant’s Apricot profile and go to Student Profile → View Folder → Services / Case Notes. Document the case-management interaction there. For Employment Services follow-up notes, include the contact date, method (phone, email, text, etc.), the participant’s response, and any interview, referral, or employment-status updates.",sources:[byId("g147"),byId("g316")].filter(Boolean)};
       }
@@ -717,7 +801,7 @@
       const sourceRecords=Array.isArray(data)?data:[];
       const groups={};sourceRecords.forEach(r=>groups[r.sourceKind]=(groups[r.sourceKind]||0)+1);
       records=prepareRecords(sourceRecords);
-      document.getElementById("sourceSummary").textContent=`Sources indexed: ${groups["Program guide"]||0} program-guide segments, ${groups["SNAP guide"]||0} SNAP guide segments, ${groups["Apricot how-to"]||0} Apricot how-to segments, ${groups["Training video"]||0} high-level summaries from three Canva videos, and ${groups["Official website"]||0} public website entries, plus ${groups["Staff clarification"]||0} staff clarifications. Search hides heading-only items, table headers, diagram symbols, and repeated lines. Video notes summarize sampled captions/screens; verify exact steps in current Apricot. Public website details may be general or change; confirm exact current requirements with a case manager.`;
+      document.getElementById("sourceSummary").textContent=`Sources indexed: ${groups["Program guide"]||0} program-guide segments, ${groups["SNAP guide"]||0} SNAP guide segments, ${groups["Apricot how-to"]||0} Apricot how-to segments, ${groups["Training video"]||0} high-level summaries from three Canva videos, and ${groups["Official website"]||0} public website entries, ${groups["Program calendar"]||0} tentative program-calendar entries, plus ${groups["Staff clarification"]||0} staff clarifications. Calendar dates are tentative; check Teams. Search hides heading-only items, table headers, diagram symbols, and repeated lines. Video notes summarize sampled captions/screens; verify exact steps in current Apricot. Public website details may be general or change; confirm exact current requirements with a case manager.`;
       document.querySelectorAll(".filter").forEach(button=>{const filter=button.dataset.filter;const n=filter==="all"?records.length:records.filter(r=>matchesFilter(r,filter)).length;const target=button.querySelector(".count");if(target)target.textContent=n.toLocaleString();});
       render();
     }).catch(error=>{
