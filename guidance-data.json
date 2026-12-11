@@ -8521,13 +8521,13 @@
   },
   {
     "id": "web-workforce-cdl",
-    "source": "Tec Centro Berks Official Website (reviewed November 6, 2026)",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
     "sourceKind": "Official website",
     "sourceUrl": "https://teccentroberks.org/workforce-training/",
     "section": "CDL program",
-    "title": "CDL program",
+    "title": "CDL program requirements and eligibility",
     "area": "Workforce Training",
-    "text": "The official Workforce Training page describes CDL preparation in commercial driving basics, road safety, vehicle awareness and inspections, career readiness, and trip planning. It says specific license requirements, testing steps, and eligibility details are reviewed during enrollment. Ask a case worker for the current CDL permit, physical, language, schedule, funding, and cohort requirements."
+    "text": "The public CDL page describes commercial-driving preparation in road safety, vehicle awareness and inspections, career readiness, and trip planning. It says the exact license requirements, testing steps, and eligibility details are reviewed during enrollment; it does not publish a complete checklist. Ask the enrollment case worker to confirm current permit, physical, language, funding, and cohort requirements."
   },
   {
     "id": "web-workforce-ict",
@@ -8731,7 +8731,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "Student follow-up",
-    "text": "Send the follow-up form to the student by email or text. If the student does not complete it, call the student to obtain the information. The specific send deadline or number of attempts is not stated in this clarification."
+    "text": "Send the post-training follow-up form or request by email or text. The program guide requires 30/60/90-day contact after graduation, with each contact and its details recorded in Apricot → Student Profile → View Folder → [EMPLOYMENT] Job Placement/Employment Retention Tracking. For job-stability follow-up, continue 30/60/90-day contacts after employment begins. If the student does not complete the form or respond, call to obtain the information and document the attempt. The guide gives follow-up intervals, not a separate form-specific send deadline; verify any different survey deadline with the supervisor."
   },
   {
     "id": "staffclar-spal-balance-20261125",
@@ -8740,7 +8740,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "SPAL lifetime balance",
-    "text": "The SPAL lifetime maximum is $1,000. To estimate the remaining balance, subtract prior SPAL funding that was approved or issued against the lifetime limit; do not subtract requests that were not approved. Category limits also apply. Have designated SNAP 50/50 staff verify the participant-specific balance before promising funds."
+    "text": "The lifetime SPAL maximum is $1,000. For a working estimate, subtract SPAL amounts the student has already requested or received from the lifetime total and apply category limits ($350 technology and $150 clothing). The case manager does not have a participant-specific CWDS balance lookup; ask designated SNAP 50/50 staff to verify the current balance before promising funds. Confirm whether pending requests count before finalizing the estimate."
   },
   {
     "id": "staffclar-spal-receipts-20261125",
@@ -8749,7 +8749,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "SPAL receipt requirements",
-    "text": "The SNAP 50/50 guide says receipts must be submitted within 14 days after purchase; if receipts are not submitted by the deadline, the participant will receive an invoice for the full funded amount and must repay it. The guide does not give a separate lost-receipt or replacement procedure. Contact designated SNAP 50/50 staff promptly."
+    "text": "SNAP 50/50 receipts are due within 14 days after purchase. Staff clarification says that if a participant loses a receipt, the CAO invoices the participant for the funded amount, which the participant must repay. Contact designated SNAP 50/50 staff promptly to confirm what documentation is needed and how to handle the case; the guide does not describe a replacement-receipt process."
   },
   {
     "id": "staffclar-support-escalation-20261125",
@@ -8759,5 +8759,545 @@
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "Referrals and supervisor support",
     "text": "Refer a student to the Community Navigator for needs such as food, housing, financial difficulty, or clothing. Escalate an issue to the supervisor when the applicable guide says to do so, or when the issue is urgent or you are unsure how to handle it. For SNAP 50/50 payment problems, contact the designated SNAP 50/50 staff."
+  },
+  {
+    "id": "web-workforce-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/workforce-training/",
+    "section": "Workforce Training / General enrollment guidance",
+    "title": "Workforce Training general requirements",
+    "area": "Workforce Training",
+    "text": "The public Workforce Training page says students should be 18 or older, interested in hands-on trades, reliable and ready to attend consistently, willing to learn safety, technical skills and job readiness, and able to meet physical expectations common in trades. A high school diploma or GED/HiSET is needed for employment, but students may work toward equivalency while in training. English Level 2 is recommended, and ESL is included while enrolled. These are general guidelines, not a final eligibility decision for a specific course; confirm program-specific requirements with the case worker."
+  },
+  {
+    "id": "staffclar-cdl-requirements-20261211",
+    "source": "Staff-provided CDL enrollment information — verify current cohort",
+    "sourceKind": "Staff clarification",
+    "sourceUrl": "",
+    "section": "Workforce Training / CDL requirements",
+    "title": "Staff checklist for CDL enrollment",
+    "area": "Workforce Training",
+    "text": "Staff-provided CDL A enrollment information lists a CDL A learner's permit and DOT physical, and English Level 2; an applicant below the English level should complete the CDL English course. The public website does not publish this full checklist. Confirm current cohort requirements with the Director of Recruitment and Enrollment or case worker before advising a student; check Teams for current dates and schedule."
+  },
+  {
+    "id": "web-cna-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/allied-health-programs/",
+    "section": "Allied Health / Certified Nurse Aide / Requirements",
+    "title": "CNA program requirements",
+    "area": "Allied Health",
+    "text": "The public CNA page says enrollment documents may include background clearances, health examination form, drug-test results, TB test results, immunization records, flu-shot documentation, a valid photo ID, and the ability to stand for extended periods and lift at least 50 pounds. That page labels COVID-19 vaccination optional, while the health-program enrollment packet has different vaccine language. Ask the case worker for the current cohort checklist before treating vaccine or clearance items as final."
+  },
+  {
+    "id": "web-phlebotomy-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/allied-health-programs/",
+    "section": "Allied Health / Phlebotomy / Requirements",
+    "title": "Phlebotomy program requirements",
+    "area": "Allied Health",
+    "text": "The public Phlebotomy page lists requirements that may include a RACC application, valid photo ID, medical insurance card, Social Security card, high-school diploma or equivalent, required background clearances, CareerLink account information, health examination form, TB and drug-test results, flu-shot documentation, immunization records, and COVID-19 vaccination (the web page labels COVID vaccination optional). The enrollment package gives additional clearance and clinical requirements and has conflicting vaccine language. Confirm the exact current checklist with the case worker."
+  },
+  {
+    "id": "web-medical-assistant-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/allied-health-programs/",
+    "section": "Allied Health / Medical Assistant / Requirements",
+    "title": "Medical Assistant program requirements",
+    "area": "Allied Health",
+    "text": "The public Medical Assistant page says enrollment requirements may include a RACC application, valid photo ID, high-school diploma or equivalent, medical insurance card, Social Security card, background clearances, health examination form, TB test results, drug-test results, flu-shot documentation, and COVID-19 vaccination documentation. A case worker should confirm the current cohort checklist."
+  },
+  {
+    "id": "web-medical-records-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/allied-health-programs/",
+    "section": "Allied Health / Medical Records and Billing / Requirements",
+    "title": "Medical Records and Billing program requirements",
+    "area": "Allied Health",
+    "text": "The public Medical Records and Billing Specialist page says enrollment requirements may include a RACC application, valid photo ID, medical insurance card, Social Security card, high-school diploma or equivalent, required background clearances, FBI background clearances, and Child Abuse Clearance. A case worker should confirm the exact current checklist for the cohort."
+  },
+  {
+    "id": "web-culinary-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/culinary-arts-and-catering/",
+    "section": "Culinary Arts / Requirements",
+    "title": "Culinary Arts program requirements and duration",
+    "area": "Culinary Arts",
+    "text": "The public Culinary Arts page describes a 16-week program. It says students must provide a Pennsylvania state ID or official ID from their country of origin, should be willing to learn and interested in culinary work, and should be prepared to work in food service after completion. Students who complete the course and pass the required exam receive ServSafe certification. Verify the current cohort checklist and dates with a case worker; the staff planning calendar may show a different cohort span."
+  },
+  {
+    "id": "web-hiset-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/adult-basic-education/",
+    "section": "Adult Basic Education / HiSET / Requirements",
+    "title": "HiSET program requirements",
+    "area": "Adult Basic Education",
+    "text": "The public HiSET page lists requirements of age 18 or older, Berks County residence, valid photo ID, completed enrollment paperwork, and a meeting with a case worker to review next steps. Students prepare in reading, writing, math, science, and social studies and earn a high-school equivalency diploma after completing the pathway and passing the required exam."
+  },
+  {
+    "id": "web-esl-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/adult-basic-education/",
+    "section": "Adult Basic Education / ESL / Requirements",
+    "title": "ESL program requirements",
+    "area": "Adult Basic Education",
+    "text": "The public Vocational ESL page lists age 18 or older, Berks County residence, valid photo ID, completed enrollment paperwork, and a meeting with a case worker to review next steps. ESL instruction supports speaking, listening, reading, writing, and workplace communication. Confirm current class level and cohort details with a case worker."
+  },
+  {
+    "id": "web-digital-literacy-requirements-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/training/digital-literacy/",
+    "section": "Digital Literacy / Enrollment Requirements",
+    "title": "Digital Literacy program requirements",
+    "area": "Digital Literacy",
+    "text": "The public Digital Literacy page lists a valid photo ID, completed enrollment paperwork, a placement or skill review if needed, and a meeting with a case worker to determine the right class level. Confirm current dates and any additional steps with the case worker."
+  },
+  {
+    "id": "web-open-registration-20261211",
+    "source": "Tec Centro Berks Official Website (reviewed December 11, 2026)",
+    "sourceKind": "Official website",
+    "sourceUrl": "https://teccentroberks.org/contact-us/",
+    "section": "Contact Us / Open Registration",
+    "title": "How to register or ask about a program",
+    "area": "Organization-wide",
+    "text": "The public Contact Us page lists open registration on Thursdays from 9:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:00 p.m., with lunch closure from noon to 1:00 p.m. It also links the Request for Services form and lists the office number as (484) 513-3348. Verify registration hours and program availability on the current website or with a case worker before sending someone in."
+  },
+  {
+    "id": "staffclar-data-corrections-20261211",
+    "source": "Staff clarification provided for AskTec (December 11, 2026)",
+    "sourceKind": "Staff clarification",
+    "sourceUrl": "",
+    "section": "Systems / Data corrections and duplicate records",
+    "title": "Correcting an Apricot entry or duplicate record",
+    "area": "Shared Standards",
+    "text": "Case managers use Apricot for participant records; ORS is no longer used and CWDS is limited to designated SNAP 50/50 staff. The current guidance does not give a correction or merge procedure for an incorrect Apricot entry or duplicate profile. Do not make a second record or guess at a merge. Ask the supervisor or Apricot/IT support for the approved correction, and use the Teams IT-ticket process for access or technical problems. CWDS lookups go to designated SNAP 50/50 staff."
+  },
+  {
+    "id": "staffclar-it-support-20261211",
+    "source": "Staff clarification provided for AskTec (December 11, 2026)",
+    "sourceKind": "Staff clarification",
+    "sourceUrl": "",
+    "section": "Systems / Access support",
+    "title": "If a case manager cannot access a system",
+    "area": "Shared Standards",
+    "text": "Case managers use Apricot and should submit an IT ticket through Teams for access or technical problems, then notify the supervisor if the issue blocks a time-sensitive task. Case managers do not use CWDS; route CWDS record or eligibility lookups to designated SNAP 50/50 staff. ORS is no longer used."
+  },
+  {
+    "id": "staffclar-finance-20261211",
+    "source": "Staff clarification provided for AskTec (December 11, 2026)",
+    "sourceKind": "Staff clarification",
+    "sourceUrl": "",
+    "section": "Payments / Finance and SNAP 50/50",
+    "title": "Student reimbursement and payment questions",
+    "area": "Organization-wide",
+    "text": "For a SNAP 50/50 payment or SPAL problem, contact the designated SNAP 50/50 staff; case managers should not investigate CWDS themselves. For other student reimbursements or payment problems, the available guide does not name an individual owner or list an official request form or deadline. Contact Finance or the supervisor and describe the program, transaction date/reference, amount, what happened, and what help is needed; ask Finance which supporting documents and approved channel are required before sending sensitive student details."
+  },
+  {
+    "id": "staffclar-employment-decline-20261211",
+    "source": "Staff clarification provided for AskTec (December 11, 2026)",
+    "sourceKind": "Staff clarification",
+    "sourceUrl": "",
+    "section": "Employment Services / Post-training follow-up",
+    "title": "If a graduate declines to share employment information",
+    "area": "Employment Services",
+    "text": "The guide requires case managers to document follow-up attempts, the contact method and date, the participant's response, and employment or referral updates in Apricot. If a graduate declines to provide employment information, document that they declined and what follow-up was offered; do not enter unverified employment details. The guide does not state a consequence for declining, so ask the supervisor about any required reporting or next step."
+  },
+  {
+    "id": "calendar2027-culinary-arts-pastry-cohort-1-4",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Culinary Arts & Pastry / Cohort 1",
+    "title": "Tentative 2027 class dates: Culinary Arts & Pastry — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: December 7, 2026. Listed end date: May 28, 2027. The listed start-to-end date span is about 25 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Fri. Certification field as listed: ServSafe Manager & Allergen Certification & Restaurant Ready. Calendar note: 24 weeks. Winter break 12/23/2026 – 1/1/2027."
+  },
+  {
+    "id": "calendar2027-it-support-specialist-cohort-1-5",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / IT Support Specialist / Cohort 1",
+    "title": "Tentative 2027 class dates: IT Support Specialist — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 11, 2027. Listed end date: June 25, 2027. The listed start-to-end date span is about 24 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Thu. Certification field as listed: CompTIA Tech+."
+  },
+  {
+    "id": "calendar2027-commercial-driver-s-license-cdl-cohort-1-6",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Commercial Driver's License (CDL) / Cohort 1",
+    "title": "Tentative 2027 class dates: Commercial Driver's License (CDL) — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 11, 2027. The end-date cell is inconsistent with this 2027 cohort and must not be shared as a valid date. Check Teams for the corrected end date. The time field on this CDL row is inconsistent; verify the schedule in Teams before sharing. Certification field as listed: Commercial Driver's License (CDL) - (CDL Class A)."
+  },
+  {
+    "id": "calendar2027-certified-nurse-aide-cna-cohort-1-7",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Certified Nurse Aide (CNA) / Cohort 1",
+    "title": "Tentative 2027 class dates: Certified Nurse Aide (CNA) — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 19, 2027. Listed end date: March 3, 2027. The listed start-to-end date span is about 6 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: NNAAP certification."
+  },
+  {
+    "id": "calendar2027-medical-assistant-cohort-1-8",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Medical Assistant / Cohort 1",
+    "title": "Tentative 2027 class dates: Medical Assistant — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 19, 2027. Listed end date: July 23, 2027. The listed start-to-end date span is about 26 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Fri. Certification field as listed: NHA Certified Clinical Medical Assistant (CCMA)."
+  },
+  {
+    "id": "calendar2027-phlebotomy-cohort-1-9",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Phlebotomy / Cohort 1",
+    "title": "Tentative 2027 class dates: Phlebotomy — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 25, 2027. Listed end date: March 24, 2027. The listed start-to-end date span is about 8 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon & Wed. Certification field as listed: NHA Certified Phlebotomy Technician (CPT)."
+  },
+  {
+    "id": "calendar2027-hvac-cohort-1-10",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / HVAC / Cohort 1",
+    "title": "Tentative 2027 class dates: HVAC — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 28, 2027. Listed end date: June 30, 2027. The listed start-to-end date span is about 22 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-certified-nurse-aide-cna-cohort-2-11",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Certified Nurse Aide (CNA) / Cohort 2",
+    "title": "Tentative 2027 class dates: Certified Nurse Aide (CNA) — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: March 15, 2027. Listed end date: April 27, 2027. The listed start-to-end date span is about 6 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: NNAAP certification."
+  },
+  {
+    "id": "calendar2027-commercial-driver-s-license-cdl-cohort-2-12",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Commercial Driver's License (CDL) / Cohort 2",
+    "title": "Tentative 2027 class dates: Commercial Driver's License (CDL) — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: March 15, 2027. Listed end date: April 30, 2027. The listed start-to-end date span is about 7 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. The time field on this CDL row is inconsistent; verify the schedule in Teams before sharing. Certification field as listed: Commercial Driver's License (CDL) - (CDL Class A)."
+  },
+  {
+    "id": "calendar2027-medical-records-billing-specialist-cohort-1-13",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Medical Records & Billing Specialist / Cohort 1",
+    "title": "Tentative 2027 class dates: Medical Records & Billing Specialist — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 5, 2027. Listed end date: September 10, 2027. The listed start-to-end date span is about 23 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: Certified Billing and Coding Specialist (CBCS), NHA."
+  },
+  {
+    "id": "calendar2027-phlebotomy-cohort-2-14",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Phlebotomy / Cohort 2",
+    "title": "Tentative 2027 class dates: Phlebotomy — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 12, 2027. Listed end date: June 9, 2027. The listed start-to-end date span is about 8 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon & Wed. Certification field as listed: NHA Certified Phlebotomy Technician (CPT)."
+  },
+  {
+    "id": "calendar2027-facilities-maintenance-cohort-1-15",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Facilities Maintenance / Cohort 1",
+    "title": "Tentative 2027 class dates: Facilities Maintenance — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 26, 2027. Listed end date: October 22, 2027. The listed start-to-end date span is about 26 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-industrial-control-technician-cohort-1-16",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Industrial Control Technician / Cohort 1",
+    "title": "Tentative 2027 class dates: Industrial Control Technician — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 26, 2027. Listed end date: October 22, 2027. The listed start-to-end date span is about 26 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: SACA, NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-certified-nurse-aide-cna-cohort-3-17",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Certified Nurse Aide (CNA) / Cohort 3",
+    "title": "Tentative 2027 class dates: Certified Nurse Aide (CNA) — Cohort 3",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: May 10, 2027. Listed end date: June 23, 2027. The listed start-to-end date span is about 6 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: NNAAP certification."
+  },
+  {
+    "id": "calendar2027-commercial-driver-s-license-cdl-cohort-3-18",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Commercial Driver's License (CDL) / Cohort 3",
+    "title": "Tentative 2027 class dates: Commercial Driver's License (CDL) — Cohort 3",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: May 10, 2027. Listed end date: June 25, 2027. The listed start-to-end date span is about 7 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. The time field on this CDL row is inconsistent; verify the schedule in Teams before sharing. Certification field as listed: Commercial Driver's License (CDL) - (CDL Class A)."
+  },
+  {
+    "id": "calendar2027-medical-assistant-cohort-2-19",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Medical Assistant / Cohort 2",
+    "title": "Tentative 2027 class dates: Medical Assistant — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: May 10, 2027. Listed end date: October 22, 2027. The listed start-to-end date span is about 24 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Fri. Certification field as listed: NHA Certified Clinical Medical Assistant (CCMA)."
+  },
+  {
+    "id": "calendar2027-plumbing-cohort-1-20",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Plumbing / Cohort 1",
+    "title": "Tentative 2027 class dates: Plumbing — Cohort 1",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: May 24, 2027. Listed end date: November 18, 2027. The listed start-to-end date span is about 25 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-culinary-arts-pastry-cohort-2-21",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Culinary Arts & Pastry / Cohort 2",
+    "title": "Tentative 2027 class dates: Culinary Arts & Pastry — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: June 7, 2027. Listed end date: November 19, 2027. The listed start-to-end date span is about 24 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Fri. Certification field as listed: ServSafe Manager & Allergen Certification & Restaurant Ready."
+  },
+  {
+    "id": "calendar2027-certified-nurse-aide-cna-cohort-4-22",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Certified Nurse Aide (CNA) / Cohort 4",
+    "title": "Tentative 2027 class dates: Certified Nurse Aide (CNA) — Cohort 4",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: July 6, 2027. Listed end date: August 17, 2027. The listed start-to-end date span is about 6 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: NNAAP certification."
+  },
+  {
+    "id": "calendar2027-hvac-cohort-2-23",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / HVAC / Cohort 2",
+    "title": "Tentative 2027 class dates: HVAC — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: August 2, 2027. Listed end date: February 10, 2028. The listed start-to-end date span is about 27 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-phlebotomy-cohort-3-24",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Phlebotomy / Cohort 3",
+    "title": "Tentative 2027 class dates: Phlebotomy — Cohort 3",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: September 7, 2027. Listed end date: November 3, 2027. The listed start-to-end date span is about 8 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon & Wed. Certification field as listed: NHA Certified Phlebotomy Technician (CPT)."
+  },
+  {
+    "id": "calendar2027-it-support-specialist-cohort-2-25",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / IT Support Specialist / Cohort 2",
+    "title": "Tentative 2027 class dates: IT Support Specialist — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: September 13, 2027. Listed end date: March 16, 2028. The listed start-to-end date span is about 26 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 2:30 PM; Mon – Thu. Certification field as listed: CompTIA Tech+."
+  },
+  {
+    "id": "calendar2027-certified-nurse-aide-cna-cohort-5-26",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Certified Nurse Aide (CNA) / Cohort 5",
+    "title": "Tentative 2027 class dates: Certified Nurse Aide (CNA) — Cohort 5",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: September 13, 2027. Listed end date: October 25, 2027. The listed start-to-end date span is about 6 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:30 PM; Mon – Fri. Certification field as listed: NNAAP certification."
+  },
+  {
+    "id": "calendar2027-commercial-driver-s-license-cdl-cohort-4-27",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Commercial Driver's License (CDL) / Cohort 4",
+    "title": "Tentative 2027 class dates: Commercial Driver's License (CDL) — Cohort 4",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: September 13, 2027. Listed end date: October 29, 2027. The listed start-to-end date span is about 7 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. The time field on this CDL row is inconsistent; verify the schedule in Teams before sharing. Certification field as listed: Commercial Driver's License (CDL) - (CDL Class A)."
+  },
+  {
+    "id": "calendar2027-facilities-maintenance-cohort-2-28",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Facilities Maintenance / Cohort 2",
+    "title": "Tentative 2027 class dates: Facilities Maintenance — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: November 15, 2027. Listed end date: May 26, 2028. The listed start-to-end date span is about 28 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-industrial-control-technician-cohort-2-29",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Industrial Control Technician / Cohort 2",
+    "title": "Tentative 2027 class dates: Industrial Control Technician — Cohort 2",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: November 15, 2027. Listed end date: May 26, 2028. The listed start-to-end date span is about 28 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: AM | 9:00 AM – 1:00 PM; Mon – Fri. Certification field as listed: SACA, NCCER & OSHA."
+  },
+  {
+    "id": "calendar2027-forklift-training-cohort-1-to-12-30",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Workforce Training / Forklift Training / Cohort 1 to 12",
+    "title": "Tentative 2027 class dates: Forklift Training — Cohort 1 to 12",
+    "area": "Workforce Training",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Start and end dates have not been added to the workbook; check Teams for the current schedule. Certification field as listed: Forklift certification. Calendar note: Dates to be added. No interview appointment required."
+  },
+  {
+    "id": "calendar2027-esl-semester-1-12-weeks-33",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL / Semester 1 (12 weeks)",
+    "title": "Tentative 2027 class dates: ESL — Semester 1 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 11, 2027. Listed end date: March 31, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM & 6:00 – 9:00 PM; Mon - Wed & Tue -Thu. Certification field as listed: English level gains (CASAS)."
+  },
+  {
+    "id": "calendar2027-ged-semester-1-12-weeks-34",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / GED / Semester 1 (12 weeks)",
+    "title": "Tentative 2027 class dates: GED — Semester 1 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 11, 2027. Listed end date: March 31, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Mon & Wed. Certification field as listed: GED."
+  },
+  {
+    "id": "calendar2027-hiset-semester-1-12-weeks-35",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / HiSET / Semester 1 (12 weeks)",
+    "title": "Tentative 2027 class dates: HiSET — Semester 1 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: January 12, 2027. Listed end date: April 1, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Tue & Thu. Certification field as listed: HiSET."
+  },
+  {
+    "id": "calendar2027-esl-semester-2-12-weeks-36",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL / Semester 2 (12 weeks)",
+    "title": "Tentative 2027 class dates: ESL — Semester 2 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 12, 2027. Listed end date: June 30, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM & 6:00 – 9:00 PM; Mon - Wed & Tue -Thu. Certification field as listed: English level gains (CASAS)."
+  },
+  {
+    "id": "calendar2027-ged-semester-2-12-weeks-37",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / GED / Semester 2 (12 weeks)",
+    "title": "Tentative 2027 class dates: GED — Semester 2 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 12, 2027. Listed end date: June 30, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Mon & Wed. Certification field as listed: GED."
+  },
+  {
+    "id": "calendar2027-hiset-semester-2-12-weeks-38",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / HiSET / Semester 2 (12 weeks)",
+    "title": "Tentative 2027 class dates: HiSET — Semester 2 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 13, 2027. Listed end date: July 1, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Mon & Wed. Certification field as listed: HiSET."
+  },
+  {
+    "id": "calendar2027-esl-cdl-semester-2-6-weeks-if-applicable-39",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL -CDL / Semester 2 (6 weeks) (If applicable)",
+    "title": "Tentative 2027 class dates: ESL -CDL — Semester 2 (6 weeks) (If applicable)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: April 13, 2027. Listed end date: May 20, 2027. The listed start-to-end date span is about 5 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. The time field on this CDL row is inconsistent; verify the schedule in Teams before sharing."
+  },
+  {
+    "id": "calendar2027-esl-boot-camp-summer-boot-camp-6-weeks-40",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL Boot Camp / Summer Boot Camp (6 weeks)",
+    "title": "Tentative 2027 class dates: ESL Boot Camp — Summer Boot Camp (6 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: July 12, 2027. Listed end date: August 18, 2027. The listed start-to-end date span is about 5 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: TBD; TBD. Certification field as listed: English level gains (CASAS). Calendar note: No pre-test required. Post-test on the last day."
+  },
+  {
+    "id": "calendar2027-esl-semester-3-12-weeks-42",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL / Semester 3 (12 weeks)",
+    "title": "Tentative 2027 class dates: ESL — Semester 3 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: August 30, 2027. Listed end date: November 17, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM & 6:00 – 9:00 PM; Mon - Wed & Tue -Thu. Certification field as listed: English level gains (CASAS)."
+  },
+  {
+    "id": "calendar2027-ged-semester-3-12-weeks-43",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / GED / Semester 3 (12 weeks)",
+    "title": "Tentative 2027 class dates: GED — Semester 3 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: August 30, 2027. Listed end date: November 17, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Mon & Wed. Certification field as listed: GED."
+  },
+  {
+    "id": "calendar2027-hiset-semester-3-12-weeks-44",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / HiSET / Semester 3 (12 weeks)",
+    "title": "Tentative 2027 class dates: HiSET — Semester 3 (12 weeks)",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Listed start date: August 30, 2027. Listed end date: November 17, 2027. The listed start-to-end date span is about 11 calendar weeks; this is not a confirmed number of instructional weeks and may include breaks or non-class days. Schedule as listed: 9:00 AM – 12:00 PM; Tue & Thu. Certification field as listed: HiSET."
+  },
+  {
+    "id": "calendar2027-esl-2028-semester-1-45",
+    "source": "Programs Calendar.xlsx — 2027 staff planning calendar (tentative)",
+    "sourceKind": "Program calendar",
+    "sourceUrl": "",
+    "section": "Adult Basic Education / ESL / 2028 Semester 1",
+    "title": "Tentative 2027 class dates: ESL — 2028 Semester 1",
+    "area": "Adult Basic Education",
+    "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Start and end dates have not been added to the workbook; check Teams for the current schedule. Schedule as listed: 9:00 AM – 12:00 PM & 6:00 – 9:00 PM; Mon - Wed & Tue -Thu. Certification field as listed: English level gains (CASAS). Calendar note: Pre-test for 2028; class dates to be added."
   }
 ]
