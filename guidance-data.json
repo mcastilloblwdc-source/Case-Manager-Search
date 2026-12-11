@@ -8704,7 +8704,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "Attendance and student support",
-    "text": "For a student absent for several weeks, document outreach attempts in Apricot, including calls, texts, emails, dates, and outcomes. Follow the applicable program attendance guide for next steps. If outreach is unsuccessful or the next step is unclear, contact the supervisor."
+    "text": "After a student is absent, contact them by text, email, and phone call. Document every attempt, including the date, method, and outcome, in an Apricot case note. Follow the relevant case manager guide for next steps. If contact attempts do not work or the next step is unclear, contact the supervisor."
   },
   {
     "id": "staffclar-academic-20261125",
@@ -8749,7 +8749,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "SPAL receipt requirements",
-    "text": "SNAP 50/50 receipts are due within 14 days after purchase. Staff clarification says that if a participant loses a receipt, the CAO invoices the participant for the funded amount, which the participant must repay. Contact designated SNAP 50/50 staff promptly to confirm what documentation is needed and how to handle the case; the guide does not describe a replacement-receipt process."
+    "text": "SNAP 50/50 receipts are due within 14 days after purchase. If a participant loses a receipt or fails to submit one, the CAO issues an official invoice for the entire funded amount, which the participant must repay. Contact designated SNAP 50/50 staff promptly to confirm what documentation to record; the guide does not describe a replacement-receipt process."
   },
   {
     "id": "staffclar-support-escalation-20261125",
@@ -8878,7 +8878,7 @@
     "section": "Systems / Data corrections and duplicate records",
     "title": "Correcting an Apricot entry or duplicate record",
     "area": "Shared Standards",
-    "text": "Case managers use Apricot for participant records; ORS is no longer used and CWDS is limited to designated SNAP 50/50 staff. The current guidance does not give a correction or merge procedure for an incorrect Apricot entry or duplicate profile. Do not make a second record or guess at a merge. Ask the supervisor or Apricot/IT support for the approved correction, and use the Teams IT-ticket process for access or technical problems. CWDS lookups go to designated SNAP 50/50 staff."
+    "text": "Sally handles data fixes, including corrections to incorrect participant data or duplicate records. Case managers use Apricot; ORS is retired and CWDS access is limited to designated SNAP 50/50 staff. Do not create a duplicate profile or attempt an unapproved merge. Contact Sally for the correction procedure. For system access or technical issues, submit an IT ticket through Teams; if a CWDS eligibility lookup is needed, contact designated SNAP 50/50 staff."
   },
   {
     "id": "staffclar-it-support-20261211",
@@ -9299,5 +9299,178 @@
     "title": "Tentative 2027 class dates: ESL — 2028 Semester 1",
     "area": "Adult Basic Education",
     "text": "TENTATIVE STAFF PLANNING CALENDAR: confirm current cohort dates and details in the Teams program calendar before sharing with a participant. Start and end dates have not been added to the workbook; check Teams for the current schedule. Schedule as listed: 9:00 AM – 12:00 PM & 6:00 – 9:00 PM; Mon - Wed & Tue -Thu. Certification field as listed: English level gains (CASAS). Calendar note: Pre-test for 2028; class dates to be added."
+  },
+  {
+    "id": "checklist-post-interview-20261211",
+    "title": "Post-interview acceptance and checklist use",
+    "area": "Shared Standards",
+    "sourceKind": "Program checklist",
+    "section": "Enrollment / interview acceptance",
+    "source": "All Programs Checklist.pdf",
+    "text": "For programs listed in the All Programs Checklist, the participant is accepted after the interview, except CDL. CDL has separate requirements and an enrollment checklist. Use each program checklist to complete enrollment and tracking tasks; do not treat every administrative checkbox as a separate acceptance criterion."
+  },
+  {
+    "id": "checklist-cna-20261211",
+    "title": "CNA registration checklist",
+    "area": "Allied Health",
+    "sourceKind": "Program checklist",
+    "section": "Allied Health / CNA",
+    "source": "All Programs Checklist.pdf; Tec Centro public CNA page",
+    "text": "After the interview the participant is accepted unless the program is CDL. CNA checklist: RACC application; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; Pennsylvania photo ID; proof of medical insurance; FBI clearance if the participant has lived in Pennsylvania for less than two years; CastleBranch requirements; API test if required; record SNAP status, add the participant to the master roster, record scholarship processing fee/waiver, and refer to RACC. The checklist also says a recent COVID vaccine is required, while Tec Centro’s public CNA page labels it optional. Confirm the current cohort requirement with the case worker."
+  },
+  {
+    "id": "checklist-phlebotomy-20261211",
+    "title": "Phlebotomy registration checklist",
+    "area": "Allied Health",
+    "sourceKind": "Program checklist",
+    "section": "Allied Health / Phlebotomy",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: RACC application; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; Pennsylvania photo ID; proof of medical insurance; high-school diploma or GED; FBI clearance; API test if required; CastleBranch requirements; record SNAP status, master roster, scholarship processing fee/waiver, and referral to RACC. Confirm current cohort-specific requirements with the case worker."
+  },
+  {
+    "id": "checklist-dental-assistant-20261211",
+    "title": "Dental Assistant registration checklist",
+    "area": "Allied Health",
+    "sourceKind": "Program checklist",
+    "section": "Allied Health / Dental Assistant",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: RACC application; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; Pennsylvania photo ID; proof of medical insurance; high-school diploma or GED; FBI clearance; API test if required; CastleBranch requirements; record SNAP status, master roster, scholarship processing fee/waiver, and referral to RACC. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-mrbs-20261211",
+    "title": "Medical Records and Billing registration checklist",
+    "area": "Allied Health",
+    "sourceKind": "Program checklist",
+    "section": "Allied Health / Medical Records and Billing",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: RACC application; API test if required; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; Pennsylvania photo ID; proof of medical insurance; high-school diploma or GED; Pennsylvania background clearance, child-abuse clearance, and FBI clearance; create the cohort folder in Teams; add the student to the master roster; record the scholarship processing fee/waiver. Confirm the current cohort checklist with the case worker."
+  },
+  {
+    "id": "checklist-medical-assistant-20261211",
+    "title": "Medical Assistant registration checklist",
+    "area": "Allied Health",
+    "sourceKind": "Program checklist",
+    "section": "Allied Health / Medical Assistant",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: RACC application; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; Pennsylvania photo ID; proof of medical insurance; high-school diploma or GED; FBI clearance; API test if required; CastleBranch requirements; record SNAP status, add the student to the master roster, record scholarship processing fee/waiver, and refer to RACC. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-facilities-20261211",
+    "title": "Facilities Maintenance registration checklist",
+    "area": "Workforce Training",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / Facilities Maintenance",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: English test if required; Universal Intake in Apricot; Short- and Long-Term Goals Form; Pennsylvania photo ID; Social Security card review; record SNAP status; create the cohort folder in Teams; add the student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-cdl-20261211",
+    "title": "CDL registration checklist",
+    "area": "Workforce Training",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / CDL",
+    "source": "All Programs Checklist.pdf",
+    "text": "CDL is the exception to the standard post-interview acceptance rule and has separate enrollment requirements. The current staff checklist includes: Student Training Program Application; Universal Intake in Apricot; Short- and Long-Term Goals Form; Social Security card review; copies of both sides of the state driver’s license; Enrollment Compliance Packet; CDL Class A learner’s permit; DOT physical; English Level 2, or completion of the CDL English course if below that level; record SNAP status; add the student to the master roster; record scholarship processing fee/waiver. The public CDL page says exact license, testing, and eligibility details are reviewed during enrollment. Confirm the current cohort checklist with the Director of Recruitment and Enrollment or case worker."
+  },
+  {
+    "id": "checklist-forklift-20261211",
+    "title": "Forklift / OSHA registration checklist",
+    "area": "Workforce Training",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / Forklift / OSHA",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: English test if required; Universal Intake in Apricot; state driver’s license; Social Security card review; record SNAP status; create the cohort folder in Teams; add the student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-hvac-20261211",
+    "title": "HVAC registration checklist",
+    "area": "Workforce Training",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / HVAC",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: English test if required; Universal Intake in Apricot; state driver’s license; Social Security card review; record SNAP status; create the cohort folder in Teams; add the student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-culinary-20261211",
+    "title": "Culinary Arts / Pastry registration checklist",
+    "area": "Culinary Arts",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / Culinary Arts / Pastry",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: English test if required; Universal Intake in Apricot; Short- and Long-Term Goals Form; Pennsylvania photo ID; Social Security card review; record SNAP status; create the cohort folder in Teams; add the student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-plumbing-20261211",
+    "title": "Commercial and Residential Plumbing registration checklist",
+    "area": "Workforce Training",
+    "sourceKind": "Program checklist",
+    "section": "Workforce Training / Plumbing",
+    "source": "All Programs Checklist.pdf",
+    "text": "After the interview the participant is accepted unless the program is CDL. Checklist: English test if required; Universal Intake in Apricot; Short- and Long-Term Goals Form; Pennsylvania photo ID; Social Security card review; record SNAP status; create the cohort folder in Teams; add the student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the case worker."
+  },
+  {
+    "id": "checklist-employment-services-20261211",
+    "title": "Employment Services registration checklist",
+    "area": "Employment Services",
+    "sourceKind": "Program checklist",
+    "section": "Employment Services / Intake",
+    "source": "All Programs Checklist.pdf",
+    "text": "Employment Services checklist: Universal Intake in Apricot; Social Security card review; Pennsylvania photo ID; record whether a resume is available; capture referral candidate details such as company, date, and comments. The checklist says this intake is completed with an Employment Specialist."
+  },
+  {
+    "id": "checklist-abe-20261211",
+    "title": "Adult Basic Education registration checklist",
+    "area": "Adult Basic Education",
+    "sourceKind": "Program checklist",
+    "section": "Adult Basic Education / HiSET / GED / ESL",
+    "source": "All Programs Checklist.pdf",
+    "text": "ABE checklist: record the HiSET/GED/ESL semester; pre-test and orientation date; Universal Intake in Apricot; Short- and Long-Term Goals Form; Pennsylvania photo ID; record SNAP status; add student to the master roster; record scholarship processing fee/waiver. Confirm current cohort requirements with the ABE case manager."
+  },
+  {
+    "id": "checklist-community-services-20261211",
+    "title": "Community Services registration checklist",
+    "area": "Community Services",
+    "sourceKind": "Program checklist",
+    "section": "Community Services / Intake",
+    "source": "All Programs Checklist.pdf",
+    "text": "Community Services checklist: state-issued photo ID, photo ID from country of origin, or passport; Universal Intake in Apricot; Community Navigator report. Complete the checklist with the Community Navigator."
+  },
+  {
+    "id": "snapstudent-process-20261211",
+    "source": "SNAP Student Guide.pdf",
+    "sourceKind": "SNAP guide",
+    "sourceUrl": "",
+    "section": "SNAP 50/50 / Participant steps",
+    "title": "SNAP 50/50 participant steps",
+    "area": "SNAP 50/50",
+    "text": "Complete the Reverse Referral Form and Authorization Form with the case manager. The CAO contacts the participant for a phone intake within 1–7 business days. After the case is cleared, the case manager tells the participant when to prepare the recommended item list. Submit one shopping-cart PDF with each item description, vendor, and grand total including tax and shipping. Wait for final approval before purchasing; the guide gives no set timeframe for funds. Buy only approved items and send receipts to the case manager within 14 days. Missing the receipt deadline triggers an official SNAP invoice requiring repayment of the entire funded amount."
+  },
+  {
+    "id": "snapstudent-funds-20261211",
+    "source": "SNAP Student Guide.pdf",
+    "sourceKind": "SNAP guide",
+    "sourceUrl": "",
+    "section": "SNAP 50/50 / Eligible costs and limits",
+    "title": "SNAP 50/50 eligible costs and limits",
+    "area": "SNAP 50/50",
+    "text": "SNAP 50/50 has a $1,000 lifetime maximum, including up to $350 for a technology device and up to $150 for clothing or a uniform. Remaining funds may cover needed training materials and supplies. Program-related costs may include certifications, processing fees, and background clearances. Transportation help may include a bus pass or car repairs, but repair assistance varies. Car insurance is not covered. Ask the case manager which documents are needed and confirm the available balance before promising an item."
+  },
+  {
+    "id": "staffclar-postinterview-20261211",
+    "title": "Acceptance after the program interview",
+    "area": "Shared Standards",
+    "sourceKind": "Staff clarification",
+    "section": "Enrollment / Acceptance",
+    "source": "Staff clarification provided December 11, 2026",
+    "text": "For programs on the All Programs Checklist, a participant is accepted after the interview, except for CDL. CDL is the exception and has separate enrollment requirements. Continue completing the program checklist for the participant’s onboarding and records."
+  },
+  {
+    "id": "staffclar-snap-repeat-20261211",
+    "title": "Prior SNAP JETS participation",
+    "area": "SNAP 50/50",
+    "sourceKind": "Staff clarification",
+    "section": "SNAP 50/50 / Prior participation",
+    "source": "Staff clarification provided December 11, 2026",
+    "text": "A participant who previously received SNAP JETS through Tec Centro cannot participate in SNAP JETS with Tec Centro again. If the participant received SNAP JETS through another organization, eligibility depends on the individual case. Send the history to designated SNAP 50/50 staff (Kidary and Meralis) for review before advising the participant."
   }
 ]
