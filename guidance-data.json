@@ -8740,7 +8740,7 @@
     "sourceKind": "Staff clarification",
     "source": "Tec Centro Berks staff clarification (November 25, 2026)",
     "section": "SPAL lifetime balance",
-    "text": "The lifetime SPAL maximum is $1,000. For a working estimate, subtract SPAL amounts the student has already requested or received from the lifetime total and apply category limits ($350 technology and $150 clothing). The case manager does not have a participant-specific CWDS balance lookup; ask designated SNAP 50/50 staff to verify the current balance before promising funds. Confirm whether pending requests count before finalizing the estimate."
+    "text": "The lifetime SPAL maximum is $1,000. For a working estimate, subtract SPAL amounts the participant has requested or received from the lifetime total and apply the category limits ($350 technology and $150 clothing). Case managers cannot look up an individual balance in CWDS; ask designated SNAP 50/50 staff to verify the current balance and clarify whether pending requests count before promising funds."
   },
   {
     "id": "staffclar-spal-receipts-20261125",
