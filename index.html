@@ -306,6 +306,7 @@
       if (record.sourceKind === "Official website") return "<span class=\"tag\">Tec Centro website</span>";
       if (record.sourceKind === "Staff clarification") return "<span class=\"tag\">Staff clarification</span>";
       if (record.sourceKind === "Program calendar") return "<span class=\"tag gold\">Tentative calendar</span>";
+      if (record.sourceKind === "Program checklist") return "<span class=\"tag\">Enrollment checklist</span>";
       return "<span class=\"tag\">TCB program guide</span>";
     }
     function isNoiseRecord(record) {
@@ -431,10 +432,13 @@
         return {title:"Which systems case managers use",text:"Case managers use Apricot for participant records. ORS is an older system and is no longer used. CWDS is limited to designated SNAP 50/50 staff; case managers should send CWDS questions or lookups to those staff.",sources:[source("staffclar-systems-20261125")].filter(Boolean)};
       }
       if (/\bsnap\b/.test(q) && /\b(jets|50 50)\b/.test(q) && /\b(previous|previously|prior|already|return|used|participat)\w*\b/.test(q)) {
-        return noAnswer("Prior SNAP JETS participation needs confirmation","The indexed guidance does not explain how prior SNAP JETS participation affects a new referral. Ask the designated SNAP 50/50 staff to check the participant’s history and eligibility before advising them.",["staffclar-systems-20261125"]);
+        return {title:"Prior SNAP JETS participation",text:"If the participant previously received SNAP JETS through Tec Centro, they cannot participate in Tec Centro’s SNAP JETS program again. If they received SNAP JETS through another organization, eligibility depends on the case. Ask Kidary and Meralis, the designated SNAP 50/50 staff, to review the history before advising the participant.",sources:[source("staffclar-snap-repeat-20261211"),source("g497")].filter(Boolean)};
       }
       if (/\bsnap\b/.test(q) && /\b(pending|waiting|awaiting)\b/.test(q) && /\b(class|classes|start|attend|begin|enroll)\w*\b/.test(q)) {
         return {title:"Starting classes while SNAP approval is pending",text:"A student may start classes while SNAP eligibility is pending. The SNAP decision does not prevent class attendance. Do not say SNAP or SPAL is approved, and do not allow purchases, until SPAL approval is confirmed.",sources:[source("staffclar-snap-pending-20261125"),source("g497")].filter(Boolean)};
+      }
+      if (/\b(after the interview|post interview|interviewed|accepted after|acceptance|admitted)\b/.test(q) && /\b(program|student|participant|accepted|interview)\b/.test(q)) {
+        return {title:"Acceptance after the interview",text:"After the interview, participants are accepted for the programs on the checklist, except CDL. CDL has separate enrollment requirements. Keep completing the program checklist for onboarding and records.",sources:[source("staffclar-postinterview-20261211")].filter(Boolean)};
       }
       if (/\b(two|2|multiple|more than one|at the same time|simultaneously)\b/.test(q) && /\b(program|programs|workforce|abe|enroll)\b/.test(q)) {
         return {title:"How many programs can a student enroll in?",text:"A student may enroll in one Workforce Training program at a time. An Adult Basic Education participant may enroll in more than one ABE program.",sources:[source("staffclar-enrollment-20261125")].filter(Boolean)};
@@ -448,8 +452,14 @@
       if (/\b(schedule|class time|class schedule)\b/.test(q) && /\b(change|switch|adjust|different)\w*\b/.test(q)) {
         return noAnswer("Schedule-change steps are not specified","The indexed guidance does not explain how to approve or record a student’s schedule change. Please verify the process with the program supervisor.",["staffclar-enrollment-20261125"]);
       }
+      if (/\b(attendance|attend)\w*\b/.test(q) && /\b(add|enter|record|log|document|mark|track|how do i|where do i|electronically)\b/.test(q) && !/\b(absent|absence|missed|no show|contact|outreach|call|text|email)\b/.test(q)) {
+        return {title:"Enter attendance in Apricot",text:"Case Managers enter attendance electronically in Apricot → Classes & Terms. Keep the signed attendance sheets: collect them each Friday and upload scanned copies to the designated Teams folder. Record attendance-related progress, concerns, or incidents in Apricot → Student Profile → View Folder → [IN CLASS] Progress and Incident Notes. For an absence, also contact the student by text, email, and phone call, and document each attempt in a case note.",sources:[source("g140"),source("staffclar-attendance-20261125")].filter(Boolean)};
+      }
+      if (/\b(absent|absence|missed|misses|no show|stops attending|stopped attending)\w*\b/.test(q) && /\b(contact|call|text|email|outreach|follow up|weeks|week|several|two|without notice|what do|should i)\b/.test(q) && !/\b(add|enter|mark|track) attendance\b/.test(q)) {
+        return {title:"Contact and document every absence",text:"After an absence, contact the student by text, email, and phone call. Record every attempt, its date, method, and outcome in an Apricot case note. Then follow the applicable attendance guide for next steps. If the student does not respond or the next step is unclear, contact the supervisor.",sources:[source("staffclar-attendance-20261125")].filter(Boolean)};
+      }
       if (/\b(absent|absence|attendance|attend|stops attending|missed|misses|no show)\w*\b/.test(q) && /\b(weeks|week|several|two|without notice|stops|does not attend|doesn t attend|multiple)\b/.test(q)) {
-        return {title:"Following up after repeated absences",text:"Document each outreach attempt in Apricot, including calls, texts, or emails and the date and outcome. Then follow the applicable program attendance guide for next steps. If outreach is unsuccessful or you are unsure what to do next, contact the supervisor.",sources:[source("staffclar-attendance-20261125")].filter(Boolean)};
+        return {title:"Contact and document every absence",text:"After an absence, contact the student by text, email, and phone call. Record every attempt, its date, method, and outcome in an Apricot case note. Then follow the applicable attendance guide for next steps. If the student does not respond or the next step is unclear, contact the supervisor.",sources:[source("staffclar-attendance-20261125")].filter(Boolean)};
       }
       if (/\b(struggling|difficulty|behind|failing|academic|academically)\b/.test(q) && /\b(student|participant|class|program)\b/.test(q)) {
         return {title:"Supporting a student who is struggling academically",text:"Meet with the student to review available resources, speak with the program coordinator, and document the meeting and actions in Apricot.",sources:[source("staffclar-academic-20261125")].filter(Boolean)};
@@ -485,7 +495,7 @@
         return {title:"If a participant is missing from CWDS",text:"Case managers do not use CWDS. Ask the designated SNAP 50/50 staff to check the participant’s CWDS record or resolve access. If the issue is with Apricot or another system, the specific troubleshooting steps are not in the guide; contact your supervisor or system support.",sources:[source("staffclar-systems-20261125")].filter(Boolean)};
       }
       if (/\b(correct|correction|incorrect|wrong|mistake|duplicate|access|can t access|cannot access|not showing|isn t showing|doesn t show|does not show|appear|appearing)\b/.test(q) && /\b(apricot|record|entry|information|system|cwds|data|profile)\b/.test(q)) {
-        return {title:"Correct an Apricot entry or duplicate",text:"Use Apricot as the participant record system, but the current guide does not define an approved edit, merge, or duplicate-resolution workflow. Do not create another profile or guess at a merge. Contact your supervisor or Apricot/IT support for correction steps. For access or technical problems, submit an IT ticket through Teams; route CWDS lookups to designated SNAP 50/50 staff.",sources:[source("staffclar-data-corrections-20261211"),source("staffclar-it-support-20261211")].filter(Boolean)};
+        return {title:"Correct an Apricot entry or duplicate",text:"Sally handles participant data fixes. Contact Sally to correct an entry or resolve a duplicate; do not create a second profile or attempt an unapproved merge. Case managers use Apricot, not ORS; CWDS lookups go to designated SNAP 50/50 staff. For separate technical access issues, submit an IT ticket through Teams.",sources:[source("staffclar-data-corrections-20261211"),source("staffclar-it-support-20261211")].filter(Boolean)};
       }
       if (/\b(urgent|escalate|escalation|unsure|not sure)\b/.test(q) && /\b(issue|problem|student|participant|guide|handle)\b/.test(q)) {
         return {title:"When to escalate a student issue",text:"Escalate an issue when the relevant guide says to do so, or when it is urgent or you are unsure how to handle it. Contact the supervisor. For SNAP 50/50 payment problems, contact the designated SNAP 50/50 staff.",sources:[source("staffclar-support-escalation-20261125")].filter(Boolean)};
@@ -517,7 +527,7 @@
         return {title:"How you’ll receive the SNAP decision",text:"Kidary or Meralis will report the CAO result to you. Tell the student the status only after the result is confirmed. If no result has been shared after 7 business days, follow up with Kidary or Meralis.",sources:src("g497","g506")};
       }
       if (/\b(denied|not approved|ineligible)\b/.test(q) && /\b(snap|student|participant|spal)\b/.test(q)) {
-        return {title:"If a SNAP 50/50 referral is not approved",text:"Kidary or Meralis will tell the case manager if the student is not eligible. Update the student and do not proceed with the SPAL request.",sources:src("g497")};
+        return {title:"If a SNAP 50/50 referral is denied",text:"The case manager should tell the student that the referral was not approved. Do not proceed with SPAL purchases or assistance. Contact Kidary or Meralis if the status or next step is unclear.",sources:src("g497","staffclar-snap-repeat-20261211")};
       }
       if (/\b(when|start|begin)\b/.test(q) && /\b(spal|special allowance)\b/.test(q) && /\b(request|prepare|process|approval|approved)\b/.test(q)) {
         return {title:"When to start a SPAL request",text:"Begin SPAL preparation only after Kidary or Meralis confirms the SNAP referral is approved. Do not promise funding or let the student purchase items before SPAL approval.",sources:src("g497","staffclar-snap-pending-20261125")};
@@ -692,11 +702,69 @@
       if(duration&&program[0]==="Culinary Arts"){const pub=byId("web-culinary-requirements-20261211");if(pub)answerSources.push(pub);}
       return {title:program[0]+" tentative dates",text:lead+lines.join(". ")+(rows.length>6?". See the source for additional cohorts.":"")+" Check the current calendar in Teams before sharing or relying on dates or times.",sources:answerSources};
     }
+    function programChecklistAnswer(q,byId) {
+      const asks=/\b(checklist|document|documents|paperwork|form|forms|what do i need|what should i collect|requirements?|enrollment|registration)\b/.test(q);
+      if(!asks)return null;
+      const routes=[
+        ["Dental Assistant",/\bdental assistant\b/,"checklist-dental-assistant-20261211",null],
+        ["Medical Records and Billing",/medical records?|billing|mrbs/,"checklist-mrbs-20261211","web-medical-records-requirements-20261211"],
+        ["Medical Assistant",/medical assistant|\bma program\b/,"checklist-medical-assistant-20261211","web-medical-assistant-requirements-20261211"],
+        ["Phlebotomy",/phlebotom/,"checklist-phlebotomy-20261211","web-phlebotomy-requirements-20261211"],
+        ["CNA",/\bcna\b|nurse aide|nursing assistant/,"checklist-cna-20261211","web-cna-requirements-20261211"],
+        ["CDL",/\bcdl\b|commercial driver/,"checklist-cdl-20261211","web-workforce-cdl"],
+        ["Facilities Maintenance",/facilities maintenance/,"checklist-facilities-20261211","web-workforce-facilities"],
+        ["Forklift / OSHA",/forklift|\basha\b|osha/,"checklist-forklift-20261211","web-workforce-forklift"],
+        ["HVAC",/\bhvac\b/,"checklist-hvac-20261211","web-workforce-hvac"],
+        ["Culinary Arts",/culinary|pastry/,"checklist-culinary-20261211","web-culinary-requirements-20261211"],
+        ["Plumbing",/\bplumbing\b/,"checklist-plumbing-20261211","web-workforce-plumbing"],
+        ["Employment Services",/employment services|employment specialist/,"checklist-employment-services-20261211",null],
+        ["Adult Basic Education",/\babe\b|hiset|\bged\b|\besl\b/,"checklist-abe-20261211","web-hiset-requirements-20261211"],
+        ["Community Services",/community services|community navigator/,"checklist-community-services-20261211",null]
+      ];
+      const match=routes.find(r=>r[1].test(q));
+      const src=(...ids)=>ids.map(byId).filter(Boolean);
+      if(!match && !asks)return null;
+      if(!match) {
+        if(/\b(checklist|documents?|paperwork|forms?|what should i collect)\b/.test(q)) return {title:"Program enrollment checklists",text:"Most checklists include a Universal Intake in Apricot, identification, Social Security card review, and program-specific forms. The exact documents and tracking tasks vary by program. After the interview, participants are accepted for programs on the checklist except CDL; use the named program checklist and confirm cohort-specific items with the case worker.",sources:src("checklist-post-interview-20261211")};
+        return null;
+      }
+      const checklist=byId(match[2]);
+      if(!checklist)return null;
+      const sources=src(match[2],match[3],"checklist-post-interview-20261211");
+      let text=checklist.text;
+      const pub=match[3]?byId(match[3]):null;
+      if(pub && match[0]==="CNA") text+=" The public CNA page says healthcare documents may include health examination, drug-test, TB, immunization, and flu records, and marks COVID vaccination optional; the internal checklist says the latest COVID vaccine is required. Confirm the current cohort rule with the case worker.";
+      else if(pub && match[0]==="CDL") text+=" The public CDL page says full license, testing, and eligibility details are reviewed during enrollment. Confirm the current cohort checklist with the Director of Recruitment and Enrollment or case worker.";
+      else if(pub && /medical|phlebotomy/i.test(match[0])) text+=" Check the linked public program page and confirm the current cohort checklist with the case worker.";
+      return {title:match[0]+" enrollment checklist",text:text,sources:sources};
+    }
+    function snapStudentGuideAnswer(q,byId) {
+      const snap=/\b(snap|spal|50 50|special allowance)\b/.test(q);
+      const src=(...ids)=>ids.map(byId).filter(Boolean);
+      if(!snap)return null;
+      if(/\b(car repair|car repairs|vehicle repair|bus pass|transportation|insurance)\b/.test(q)) {
+        return {title:"SNAP 50/50 transportation and eligible costs",text:"The SNAP 50/50 guide says transportation assistance may include a bus pass or car repairs; repair assistance varies. Car insurance is not covered. Ask the case manager what documentation is needed. The guide also allows approved training materials and program-related costs, subject to the participant’s available balance and final approval.",sources:src("snapstudent-funds-20261211")};
+      }
+      if(/\b(shopping cart|item list|purchase|buy|shop|pdf|before approval|before approved)\b/.test(q)) {
+        return {title:"Prepare and submit a SNAP 50/50 item request",text:"After the case is cleared, work with the participant to prepare the recommended item list. Submit one shopping-cart PDF with item descriptions, vendors, and the total including tax and shipping. Wait for final approval and buy only approved items; the guide gives no set timeframe for funds. Send all receipts to the case manager within 14 days.",sources:src("snapstudent-process-20261211","snapstudent-funds-20261211")};
+      }
+      if(/\b(receipt|receipts)\b/.test(q) && /\b(days|deadline|submit|missing|late|not submit)\b/.test(q)) {
+        return {title:"Submit SNAP 50/50 receipts within 14 days",text:"Send every receipt to the case manager within 14 days of purchase. The SNAP Student Guide says missing this deadline triggers an official invoice for the full funded amount, which the participant must repay. If a receipt is lost, contact designated SNAP 50/50 staff promptly.",sources:src("snapstudent-process-20261211","staffclar-spal-receipts-20261125")};
+      }
+      if(/\b(balance|remaining|left|lifetime|maximum|limit|how much)\b/.test(q)) {
+        return {title:"SNAP 50/50 funding limits",text:"The lifetime maximum is $1,000 per participant, with up to $350 for technology and up to $150 for clothing or a uniform. Remaining funds may be used for approved training materials and supplies. Confirm the participant’s available balance with designated SNAP 50/50 staff before promising funds.",sources:src("snapstudent-funds-20261211","staffclar-spal-balance-20261125")};
+      }
+      return null;
+    }
     function curatedAnswer(query) {
       const q=norm(query), intent=questionIntent(query);
       const byId=id=>records.find(r=>r.id===id);
       const staffAnswer=staffClarificationAnswer(q,byId);
       if (staffAnswer) return staffAnswer;
+      const checklistAnswer=programChecklistAnswer(q,byId);
+      if (checklistAnswer) return checklistAnswer;
+      const studentGuideAnswer=snapStudentGuideAnswer(q,byId);
+      if (studentGuideAnswer) return studentGuideAnswer;
       const requirementAnswer=websiteRequirementAnswer(q,byId);
       if (requirementAnswer) return requirementAnswer;
       const guideAnswer=guideQuestionAnswer(q,byId);
@@ -801,7 +869,7 @@
       const sourceRecords=Array.isArray(data)?data:[];
       const groups={};sourceRecords.forEach(r=>groups[r.sourceKind]=(groups[r.sourceKind]||0)+1);
       records=prepareRecords(sourceRecords);
-      document.getElementById("sourceSummary").textContent=`Sources indexed: ${groups["Program guide"]||0} program-guide segments, ${groups["SNAP guide"]||0} SNAP guide segments, ${groups["Apricot how-to"]||0} Apricot how-to segments, ${groups["Training video"]||0} high-level summaries from three Canva videos, and ${groups["Official website"]||0} public website entries, ${groups["Program calendar"]||0} tentative program-calendar entries, plus ${groups["Staff clarification"]||0} staff clarifications. Calendar dates are tentative; check Teams. Search hides heading-only items, table headers, diagram symbols, and repeated lines. Video notes summarize sampled captions/screens; verify exact steps in current Apricot. Public website details may be general or change; confirm exact current requirements with a case manager.`;
+      document.getElementById("sourceSummary").textContent=`Sources indexed: ${groups["Program guide"]||0} program-guide segments, ${groups["SNAP guide"]||0} SNAP guide segments, ${groups["Apricot how-to"]||0} Apricot how-to segments, ${groups["Training video"]||0} high-level summaries from three Canva videos, and ${groups["Official website"]||0} public website entries, ${groups["Program calendar"]||0} tentative program-calendar entries, ${groups["Program checklist"]||0} program checklists, plus ${groups["Staff clarification"]||0} staff clarifications. Calendar dates are tentative; check Teams. Search hides heading-only items, table headers, diagram symbols, and repeated lines. Video notes summarize sampled captions/screens; verify exact steps in current Apricot. Public website details may be general or change; confirm exact current requirements with a case manager.`;
       document.querySelectorAll(".filter").forEach(button=>{const filter=button.dataset.filter;const n=filter==="all"?records.length:records.filter(r=>matchesFilter(r,filter)).length;const target=button.querySelector(".count");if(target)target.textContent=n.toLocaleString();});
       render();
     }).catch(error=>{
