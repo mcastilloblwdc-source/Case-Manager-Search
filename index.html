@@ -850,15 +850,15 @@
     "For technical access issues, submit an IT ticket through Teams. Send CWDS lookups to designated SNAP 50/50 staff."
   ],
   "Start a new participant intake": [
-    "Search Apricot Participant Demographics to avoid a duplicate profile.",
+    "Search Apricot Participant Demographics for an existing profile.",
     "Create a profile if none exists, or verify and update the existing one.",
     "Complete the Universal Intake/Application and required forms.",
-    "Upload clear documents and link the Request for Services to the participant profile."
+    "Upload clear documents and link the Request for Services to the profile."
   ],
   "Record a student withdrawal": [
     "Open Apricot → Student Profile → View Folder → [INTAKE] Program Enrollment Exit Section and enter Withdrawal.",
     "Add full details in Exit Notes.",
-    "Notify the Program Supervisor immediately and terminate the program enrollment."
+    "Notify the Program Supervisor immediately and terminate the enrollment."
   ],
   "Record program completion and credentials": [
     "Open Apricot → Student Profile → View Folder → [INTAKE] Program Enrollment.",
@@ -907,10 +907,10 @@
     "Complete the required fields, attach the form or link, and send."
   ],
   "Refer a student for SNAP 50/50": [
-    "Confirm the student receives SNAP and is enrolled in Workforce Training. For ABE, confirm the student plans to enter Workforce Training.",
+    "Confirm the student receives SNAP and is enrolled in Workforce Training. For ABE, confirm they plan to enter Workforce Training.",
     "Complete the Reverse Referral and Authorization Forms with the student.",
-    "Email both forms to Kidary and Meralis at least 15 days before the training start date.",
-    "They check eligibility in CWDS and forward eligible referrals to the CAO. Approval is not guaranteed."
+    "Email both forms to Kidary and Meralis at least 15 days before training starts.",
+    "They check CWDS and forward eligible referrals to the CAO. Approval is not guaranteed."
   ],
   "Prepare and submit a SNAP 50/50 item request": [
     "Wait until the case is cleared, then prepare the recommended item list with the participant.",
@@ -945,22 +945,63 @@
     "Have the participant complete the Workforce Pre-Screening and Scholarship forms.",
     "Collect a photo ID. For Allied Health, also collect health insurance and program documents.",
     "Verify all required documents before scheduling the interview."
+  ],
+  "What the Reverse Referral is for": [
+    "Complete the Reverse Referral and Authorization Forms with the participant.",
+    "Send both forms to Kidary and Meralis at least 15 days before training starts.",
+    "They check eligibility and send eligible referrals to the CAO."
+  ],
+  "Where to send a Reverse Referral": [
+    "Complete the Reverse Referral and Authorization Forms.",
+    "Email both to Kidary and Meralis at least 15 days before training starts.",
+    "Let designated SNAP staff forward the referral to the CAO."
+  ],
+  "Who contacts the CAO?": [
+    "Send the completed Reverse Referral to Kidary and Meralis.",
+    "They check CWDS and forward eligible referrals to the CAO."
+  ],
+  "How you’ll receive the SNAP decision": [
+    "Wait for Kidary or Meralis to report the confirmed CAO result.",
+    "Tell the student the confirmed status.",
+    "If no result is shared after 7 business days, follow up with Kidary or Meralis."
+  ],
+  "SNAP 50/50 review timeline": [
+    "Allow 1–7 business days for CAO review.",
+    "Kidary and Meralis report the result to the case manager, who updates the student.",
+    "If no result is shared after 7 business days, follow up with them."
+  ],
+  "Who approves a SNAP 50/50 SPAL request?": [
+    "Send the completed Reverse Referral and SPAL forms to Kidary and Meralis for final approval.",
+    "Wait for SPAL approval before telling the participant to purchase items."
+  ],
+  "SNAP 50/50 eligibility and referral": [
+    "Confirm the student receives SNAP and is enrolled in Workforce Training. For ABE, confirm plans to enter Workforce Training.",
+    "Complete the Reverse Referral and Authorization Forms with the student.",
+    "Email both to Kidary and Meralis at least 15 days before training starts.",
+    "They check CWDS and forward eligible referrals to the CAO. Approval is not guaranteed."
   ]
 };
+    let currentAnswerQuery="";
     function answerBox(answer) {
       const citations=(answer.sources||[]).map(sourceCitation).join("");
       const label=answer.noAnswer?"No answer found":(answer.sourceMatch?"Best source match":"Direct answer");
       const klass=answer.noAnswer?"direct-answer no-answer":"direct-answer";
       const raw=String(answer.text||"");
-      const steps=answerSteps[answer.title];
+      const steps=answerSteps[answer.title] || answer.steps;
+      const checklist=answer.title.endsWith(" enrollment checklist") && raw.includes(";");
+      const procedural=/^(how|where|what steps|what do i do)\b/i.test(currentAnswerQuery || "") && /^(open|go to|in apricot|use |complete|send|record|select|review|contact|check|collect|create|enter|submit|follow|refer|email|call|before|after)\b/i.test(raw);
+      const sentences=procedural && !answer.noAnswer ? raw.split(/(?<=[.!?])\s+(?=(?:Open|Go to|Select|Enter|Record|Complete|Send|Email|Call|Contact|Check|Review|Collect|Create|Upload|Submit|Follow|Notify|Wait|Confirm|Document|Then|If|For)\b)/).map(s=>s.replace(/^Then\s+/,"")) : [];
+      const listItems=checklist ? raw.slice(raw.indexOf(":")+1).split(";").map(s=>s.trim()).filter(Boolean) : [];
+      const automatic=sentences.length>1 ? sentences : [];
       const numbered=/^1\.\s+/.test(raw) ? raw.split(/\s+(?=\d+\.\s+)/).map(s=>s.replace(/^\d+\.\s+/,"")) : [];
-      const items=steps||numbered;
-      const body=items.length>1 ? '<ol class="answer-steps">'+items.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol>' : '<p>'+esc(raw)+'</p>';
+      const items=steps || (numbered.length>1 ? numbered : automatic);
+      const body=listItems.length>1 ? '<p>Program checklist</p><ul class="answer-steps">'+listItems.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ul>' : items.length>1 ? '<ol class="answer-steps">'+items.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol>' : '<p>'+esc(raw)+'</p>';
       return '<section class="'+klass+'"><div class="label">'+label+'</div><h3>'+esc(answer.title)+'</h3>'+body+citations+'</section>';
     }
     function render(query="") {
       if (!records.length) return;
       const cleanQuery=query.trim();
+      currentAnswerQuery=cleanQuery;
       const direct=curatedAnswer(cleanQuery);
       const all=filteredAndScored(cleanQuery);
       if (!cleanQuery && activeFilter==="all") {
