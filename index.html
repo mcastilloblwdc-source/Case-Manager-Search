@@ -60,6 +60,9 @@
     .direct-answer.no-answer { border-color:#ead7a8; border-left-color:var(--gold); background:#fffaf0; }
     .direct-answer .label { color:var(--green2); font-size:11px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; }
     .direct-answer h3 { margin:7px 0 8px; color:var(--ink); font-size:18px; }
+    .answer-steps { margin:12px 0 16px; padding-left:26px; color:#334f46; font-size:15px; line-height:1.6; }
+    .answer-steps li { padding-left:5px; margin:0 0 10px; }
+    .answer-steps li::marker { color:var(--green2); font-weight:800; }
     .direct-answer p { margin:0; color:#334f46; font-size:14px; line-height:1.7; white-space:pre-line; }
     .supporting-sources { margin:0 0 15px; color:var(--green2); font-size:12px; }
     .supporting-sources summary { cursor:pointer; font-weight:750; }
@@ -816,7 +819,10 @@
       const citations=(answer.sources||[]).map(sourceCitation).join("");
       const label=answer.noAnswer?"No answer found":(answer.sourceMatch?"Best source match":"Direct answer");
       const klass=answer.noAnswer?"direct-answer no-answer":"direct-answer";
-      return '<section class="'+klass+'"><div class="label">'+label+'</div><h3>'+esc(answer.title)+'</h3><p>'+esc(answer.text)+'</p>'+citations+'</section>';
+      const raw=String(answer.text||"");
+      const numbered=/^1\.\s+/.test(raw) ? raw.split(/\s+(?=\d+\.\s+)/).map(s=>s.replace(/^\d+\.\s+/,"")) : [];
+      const body=numbered.length>1 ? '<ol class="answer-steps">'+numbered.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol>' : '<p>'+esc(raw)+'</p>';
+      return '<section class="'+klass+'"><div class="label">'+label+'</div><h3>'+esc(answer.title)+'</h3>'+body+citations+'</section>';
     }
     function render(query="") {
       if (!records.length) return;
