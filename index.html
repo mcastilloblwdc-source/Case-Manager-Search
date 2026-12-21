@@ -815,13 +815,147 @@
       }
       return null;
     }
+    const answerSteps={
+  "Enter attendance in Apricot": [
+    "Open Apricot → Classes & Terms and select the correct class and term.",
+    "Mark each student ✓ for present or X for absent.",
+    "Call each absent student to ask why. Also contact them by text and email.",
+    "Record the reason and each contact attempt in an Apricot case note.",
+    "Collect signed attendance sheets every Friday and upload scanned copies to the designated Teams folder."
+  ],
+  "Contact and document every absence": [
+    "Call the student to ask why they were absent.",
+    "Also contact the student by text and email.",
+    "Record the reason, date, method and outcome of every attempt in an Apricot case note.",
+    "Follow the applicable guide. Contact the supervisor if outreach fails or the next step is unclear."
+  ],
+  "Supporting a student who is struggling academically": [
+    "Meet with the student to review available resources.",
+    "Speak with the program coordinator about support.",
+    "Document the meeting and actions in Apricot."
+  ],
+  "Send and follow up on the post-training form": [
+    "Email or text the form during the 30/60/90-day post-graduation contacts.",
+    "If the student does not complete it, call to obtain the information.",
+    "Document each contact in Apricot → Student Profile → View Folder → [EMPLOYMENT] Job Placement/Employment Retention Tracking."
+  ],
+  "Estimate the remaining SPAL balance": [
+    "Subtract prior requested or received SPAL amounts from the $1,000 lifetime maximum for a working estimate.",
+    "Apply the $350 technology and $150 clothing limits.",
+    "Ask designated SNAP 50/50 staff to verify the balance and whether pending requests count before promising funds."
+  ],
+  "Correct an Apricot entry or duplicate": [
+    "Contact Sally to correct the entry or resolve the duplicate.",
+    "Do not create a second profile or attempt an unapproved merge.",
+    "For technical access issues, submit an IT ticket through Teams. Send CWDS lookups to designated SNAP 50/50 staff."
+  ],
+  "Start a new participant intake": [
+    "Search Apricot Participant Demographics to avoid a duplicate profile.",
+    "Create a profile if none exists, or verify and update the existing one.",
+    "Complete the Universal Intake/Application and required forms.",
+    "Upload clear documents and link the Request for Services to the participant profile."
+  ],
+  "Record a student withdrawal": [
+    "Open Apricot → Student Profile → View Folder → [INTAKE] Program Enrollment Exit Section and enter Withdrawal.",
+    "Add full details in Exit Notes.",
+    "Notify the Program Supervisor immediately and terminate the program enrollment."
+  ],
+  "Record program completion and credentials": [
+    "Open Apricot → Student Profile → View Folder → [INTAKE] Program Enrollment.",
+    "Select Successfully Completed Program and use the last day of class as the completion date.",
+    "Record certifications in [CLASS COMPLETE] Training and Certification Tracking and upload the certificate."
+  ],
+  "Close the program enrollment": [
+    "For a graduate, select Successfully Completed Program in Apricot Program Enrollment and use the last day of class as the completion date.",
+    "For a withdrawal, select Withdrawal and complete Exit Notes.",
+    "Notify the Program Supervisor and terminate the withdrawn student's enrollment."
+  ],
+  "Record certifications and credentials": [
+    "Open Apricot → Student Profile → View Folder → [CLASS COMPLETE] Training and Certification Tracking.",
+    "Enter the credential and date earned.",
+    "Upload the certificate or supporting documentation to the participant’s file."
+  ],
+  "Record a participant’s new job": [
+    "Open Apricot → Student Profile → View Folder → [EMPLOYMENT] Job Placement/Employment Retention Tracking.",
+    "Create an Employment Record.",
+    "Enter employer name, job title, start date, hourly wage or income, employment status and other relevant placement details."
+  ],
+  "Support a graduate who has not found a job": [
+    "Contact the graduate and schedule an Employment Services appointment.",
+    "Continue job-search help and referrals.",
+    "Document follow-up until employment is obtained or services are no longer needed."
+  ],
+  "Document post-graduation employment support": [
+    "Email the Employment Specialist to refer the graduate, copying the Program Supervisor and Operations Director.",
+    "Record employment and retention updates in Apricot → [EMPLOYMENT] Job Placement/Employment Retention Tracking.",
+    "Document follow-up contacts in Services / Case Notes."
+  ],
+  "Add a case note in Apricot": [
+    "Open the participant’s Apricot profile → Student Profile → View Folder → Services / Case Notes.",
+    "Document the case-management interaction.",
+    "For Employment Services follow-up, include the contact date, method, participant response and interview, referral or employment updates."
+  ],
+  "Write a case note in Apricot": [
+    "Open Apricot → Student Profile → View Folder → Services / Case Notes.",
+    "Enter the contact date, method and participant response, including interview, referral or employment updates when applicable.",
+    "Document each interaction and follow-up attempt. For website requests, record the date, time, method and outcome the same day."
+  ],
+  "Send a Direct Message in Apricot": [
+    "Open Administrator → Connect → Participants and select View under Basic Education and Workforce Participants.",
+    "Search Registered first, then Unregistered if needed. Select the participant and choose Create Account if needed.",
+    "Open Direct Messages → New Direct Message.",
+    "Complete the required fields, attach the form or link, and send."
+  ],
+  "Refer a student for SNAP 50/50": [
+    "Confirm the student receives SNAP and is enrolled in Workforce Training. For ABE, confirm the student plans to enter Workforce Training.",
+    "Complete the Reverse Referral and Authorization Forms with the student.",
+    "Email both forms to Kidary and Meralis at least 15 days before the training start date.",
+    "They check eligibility in CWDS and forward eligible referrals to the CAO. Approval is not guaranteed."
+  ],
+  "Prepare and submit a SNAP 50/50 item request": [
+    "Wait until the case is cleared, then prepare the recommended item list with the participant.",
+    "Submit one shopping-cart PDF showing item descriptions, vendors and the total including tax and shipping.",
+    "Wait for final approval and buy only approved items.",
+    "Send all receipts to the case manager within 14 days of purchase."
+  ],
+  "Place a participant on the waitlist": [
+    "Collect and verify every required enrollment document before adding the participant.",
+    "Confirm the roster and Apricot information match.",
+    "Open Student Profile → View Folder → [INTAKE] Waitlist, complete the fields, link the Program Enrollment form, review and save.",
+    "Contact the participant at least monthly to confirm interest and document the outcome in Apricot."
+  ],
+  "Follow up on a website Request for Services": [
+    "Review website requests daily and check basic eligibility.",
+    "Call first. If there is no answer, text and then email.",
+    "Record the date, time, outcome and next steps for each attempt in Apricot.",
+    "Confirm the current outreach timing with a supervisor because the guide gives conflicting timing instructions."
+  ],
+  "Complete the 30/60/90-day follow-up": [
+    "Contact graduates within 30, 60 and 90 days after graduation. For job retention, count from the employment start date.",
+    "Record each contact in Apricot → Student Profile → View Folder → [EMPLOYMENT] Job Placement/Employment Retention Tracking → Comments.",
+    "Update employment status, retention, wage changes, promotions and support needs."
+  ],
+  "Use Apricot Connect to contact a participant": [
+    "Open Apricot → Administrator → Connect → Participants.",
+    "Open Direct Messages → New Direct Message to send a form.",
+    "Complete the required fields, attach the form or link, and send it to the participant."
+  ],
+  "Complete these items before the Workforce Training interview": [
+    "Create or verify the participant’s Apricot profile and complete the Universal Intake/Application.",
+    "Have the participant complete the Workforce Pre-Screening and Scholarship forms.",
+    "Collect a photo ID. For Allied Health, also collect health insurance and program documents.",
+    "Verify all required documents before scheduling the interview."
+  ]
+};
     function answerBox(answer) {
       const citations=(answer.sources||[]).map(sourceCitation).join("");
       const label=answer.noAnswer?"No answer found":(answer.sourceMatch?"Best source match":"Direct answer");
       const klass=answer.noAnswer?"direct-answer no-answer":"direct-answer";
       const raw=String(answer.text||"");
+      const steps=answerSteps[answer.title];
       const numbered=/^1\.\s+/.test(raw) ? raw.split(/\s+(?=\d+\.\s+)/).map(s=>s.replace(/^\d+\.\s+/,"")) : [];
-      const body=numbered.length>1 ? '<ol class="answer-steps">'+numbered.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol>' : '<p>'+esc(raw)+'</p>';
+      const items=steps||numbered;
+      const body=items.length>1 ? '<ol class="answer-steps">'+items.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol>' : '<p>'+esc(raw)+'</p>';
       return '<section class="'+klass+'"><div class="label">'+label+'</div><h3>'+esc(answer.title)+'</h3>'+body+citations+'</section>';
     }
     function render(query="") {
