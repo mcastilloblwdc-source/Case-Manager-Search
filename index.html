@@ -575,7 +575,7 @@
         return {title:"Documents for Workforce Training intake",text:"Before the entrance interview, complete the Universal Intake/Application, Workforce Pre-Screening Form, and participant-completed Scholarship Form. Upload a clear photo ID; Allied Health applicants also need health insurance and program documents. Verify any additional program-specific requirements before scheduling.",sources:src("g85","g86","g394")};
       }
       if (/\b(missing|incomplete|not have|doesn't have|does not have)\b/.test(q) && /\b(document|documents|form|forms|intake|interview|enrollment)\b/.test(q)) {
-        return {title:"If required enrollment documents are missing",text:"Do not schedule the Workforce Training interview or add the student to the waitlist until required forms and documents are complete and verified. Help the student complete or submit the missing item, then review the file again.",sources:src("g81","g105","g394")};
+        return {title:"If required enrollment documents are missing",text:"If a document is required for the class, the student must have it before starting. Do not allow the student to start class while a required document is missing. Help the student obtain or complete it, then verify it in the file. If you are unsure whether a document is required or how to proceed, contact your supervisor.",sources:src("staffclar-required-documents-20261221","g81","g105")};
       }
       if (/\b(english|language|proficiency)\b/.test(q) && /\b(requirements|requirement|doesn't meet|does not meet|below|minimum|score)\b/.test(q)) {
         return {title:"If a student does not meet the English requirement",text:"Administer the required English proficiency test. If the student does not reach the program’s minimum score, refer them to ESL before considering them for admission.",sources:src("g81","g392")};
@@ -979,6 +979,12 @@
     "Complete the Reverse Referral and Authorization Forms with the student.",
     "Email both to Kidary and Meralis at least 15 days before training starts.",
     "They check CWDS and forward eligible referrals to the CAO. Approval is not guaranteed."
+  ],
+  "If required enrollment documents are missing": [
+    "Check which document is required for the student’s class.",
+    "If it is required, the student cannot start class until they have it.",
+    "Help the student obtain or complete the document, then verify it in the file.",
+    "If you are unsure whether it is required or what to do, contact your supervisor."
   ]
 };
     let currentAnswerQuery="";
