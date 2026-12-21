@@ -430,6 +430,9 @@
     }
     function staffClarificationAnswer(q,byId) {
       const source=id=>byId(id);
+      if (/\b(english|esl|language proficiency)\b/.test(q) && /\b(requirements?|doesn t meet|does not meet|dont meet|do not meet|below|minimum|score|fail|fails)\b/.test(q)) {
+        return {title:"If a student does not meet the English requirement",text:"If the student does not meet the program’s minimum English requirement, refer them to English as a Second Language (ESL) classes before considering them for admission.",sources:[source("staffclar-english-referral-20261221"),source("g81"),source("g392")].filter(Boolean)};
+      }
       const noAnswer=(title,text,ids=[])=>({title,text,noAnswer:true,sources:ids.map(source).filter(Boolean)});
       if (/\b(ors|cwds|apricot)\b/.test(q) && /\b(difference|use|system|access|case manager)\b/.test(q)) {
         return {title:"Which systems case managers use",text:"Case managers use Apricot for participant records. ORS is an older system and is no longer used. CWDS is limited to designated SNAP 50/50 staff; case managers should send CWDS questions or lookups to those staff.",sources:[source("staffclar-systems-20261125")].filter(Boolean)};
@@ -577,9 +580,7 @@
       if (/\b(missing|incomplete|not have|doesn't have|does not have)\b/.test(q) && /\b(document|documents|form|forms|intake|interview|enrollment)\b/.test(q)) {
         return {title:"If required enrollment documents are missing",text:"If a document is required for the class, the student must have it before starting. Do not allow the student to start class while a required document is missing. Help the student obtain or complete it, then verify it in the file. If you are unsure whether a document is required or how to proceed, contact your supervisor.",sources:src("staffclar-required-documents-20261221","g81","g105")};
       }
-      if (/\b(english|language|proficiency)\b/.test(q) && /\b(requirements?|doesn t meet|does not meet|below|minimum|score)\b/.test(q)) {
-        return {title:"If a student does not meet the English requirement",text:"If the student does not meet the program’s minimum English requirement, refer them to English as a Second Language (ESL) classes before considering them for admission.",sources:src("staffclar-english-referral-20261221","g81","g392")};
-      }
+
       if (/\b(previously attended|attended before|returning student|prior student|existing student)\b/.test(q) && /\b(tec centro|profile|intake|student|participant)\b/.test(q)) {
         return {title:"Check whether a student already has an Apricot profile",text:"Before creating a new profile, search for the participant under Apricot Participant Demographics. A returning student does not need a new intake; update the existing Apricot record if important information has changed.",sources:src("staffclar-enrollment-20261125","g65")};
       }
